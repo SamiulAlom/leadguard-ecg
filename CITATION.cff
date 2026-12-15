@@ -3,6 +3,8 @@ message: "If you use this code or these results, please cite the paper below."
 title: "LeadGuard: A Controlled Evaluation of Reliability-Aware ECG Lead Aggregation Under Signal Corruption and Dataset Shift"
 type: software
 license: MIT
+version: 1.0.0
+repository-code: "https://github.com/SamiulAlom/leadguard-ecg"
 authors:
   - family-names: "Alom"
     given-names: "Md. Samiul"
@@ -25,4 +27,21 @@ preferred-citation:
   title: "LeadGuard: A Controlled Evaluation of Reliability-Aware ECG Lead Aggregation Under Signal Corruption and Dataset Shift"
   journal: "Bioengineering"
   year: 2026
-  status: in-review
+  status: submitted
+  authors:
+    - family-names: "Alom"
+      given-names: "Md. Samiul"
+    - family-names: "Taha"
+      given-names: "Rukaiya"
+    - family-names: "Awal"
+      given-names: "Md. Abdul"
+    - family-names: "Tuhin"
+      given-names: "Md Tuhinuzzman"
+    - family-names: "Raju"
+      given-names: "Nidadavolu Venkat Durga Sai Siva Vara Prasad"
+    - family-names: "Akter"
+      given-names: "Tanzila"
+    - family-names: "Shovon"
+      given-names: "Md."
+    - family-names: "Liew"
+      given-names: "Tze Hui"

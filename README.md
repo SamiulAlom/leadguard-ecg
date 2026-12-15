@@ -90,7 +90,7 @@ statistics tables in `results/r03` and `results/r06`).
 ## Checkpoints
 
 The 109 trained models are distributed as an archive of `best.pt` and `complete.json` per run (kept out of git because
-of their size; the download location is given with the release). `SHA256SUMS` lists the hash of the archive (first line) and of every `best.pt` (extracted path `lgckpt/<run_name>/best.pt`).
+of their size; the archive is provided with release v1.0.0). `SHA256SUMS` lists the hash of the archive (first line) and of every `best.pt` (extracted path `lgckpt/<run_name>/best.pt`).
 Put `leadguard-checkpoints-v1.zip` next to `SHA256SUMS`, unzip it there, then check the archive and every model:
 
 ```

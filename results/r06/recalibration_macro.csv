@@ -1,0 +1,385 @@
+cohort,model,adaptation,metric,macro,targets_averaged
+georgia,attention,Platt scaling and target thresholds,n,8228.0,7
+georgia,attention,no adaptation,n,8228.0,7
+georgia,attention,"raw scores adjusted for prevalence, source thresholds",n,8228.0,7
+georgia,attention,target thresholds only,n,8228.0,7
+georgia,gate,Platt scaling and target thresholds,n,8228.0,7
+georgia,gate,no adaptation,n,8228.0,7
+georgia,gate,"raw scores adjusted for prevalence, source thresholds",n,8228.0,7
+georgia,gate,target thresholds only,n,8228.0,7
+georgia,gate_aux,Platt scaling and target thresholds,n,8228.0,7
+georgia,gate_aux,no adaptation,n,8228.0,7
+georgia,gate_aux,"raw scores adjusted for prevalence, source thresholds",n,8228.0,7
+georgia,gate_aux,target thresholds only,n,8228.0,7
+georgia,residual network,Platt scaling and target thresholds,n,8228.0,7
+georgia,residual network,no adaptation,n,8228.0,7
+georgia,residual network,"raw scores adjusted for prevalence, source thresholds",n,8228.0,7
+georgia,residual network,target thresholds only,n,8228.0,7
+ptb10,attention,Platt scaling and target thresholds,n,2198.0,7
+ptb10,attention,no adaptation,n,2198.0,7
+ptb10,attention,"raw scores adjusted for prevalence, source thresholds",n,2198.0,7
+ptb10,attention,target thresholds only,n,2198.0,7
+ptb10,gate,Platt scaling and target thresholds,n,2198.0,7
+ptb10,gate,no adaptation,n,2198.0,7
+ptb10,gate,"raw scores adjusted for prevalence, source thresholds",n,2198.0,7
+ptb10,gate,target thresholds only,n,2198.0,7
+ptb10,gate_aux,Platt scaling and target thresholds,n,2198.0,7
+ptb10,gate_aux,no adaptation,n,2198.0,7
+ptb10,gate_aux,"raw scores adjusted for prevalence, source thresholds",n,2198.0,7
+ptb10,gate_aux,target thresholds only,n,2198.0,7
+ptb10,residual network,Platt scaling and target thresholds,n,2198.0,7
+ptb10,residual network,no adaptation,n,2198.0,7
+ptb10,residual network,"raw scores adjusted for prevalence, source thresholds",n,2198.0,7
+ptb10,residual network,target thresholds only,n,2198.0,7
+georgia,attention,Platt scaling and target thresholds,n_pos,603.5714285714286,7
+georgia,attention,no adaptation,n_pos,603.5714285714286,7
+georgia,attention,"raw scores adjusted for prevalence, source thresholds",n_pos,603.5714285714286,7
+georgia,attention,target thresholds only,n_pos,603.5714285714286,7
+georgia,gate,Platt scaling and target thresholds,n_pos,603.5714285714286,7
+georgia,gate,no adaptation,n_pos,603.5714285714286,7
+georgia,gate,"raw scores adjusted for prevalence, source thresholds",n_pos,603.5714285714286,7
+georgia,gate,target thresholds only,n_pos,603.5714285714286,7
+georgia,gate_aux,Platt scaling and target thresholds,n_pos,603.5714285714286,7
+georgia,gate_aux,no adaptation,n_pos,603.5714285714286,7
+georgia,gate_aux,"raw scores adjusted for prevalence, source thresholds",n_pos,603.5714285714286,7
+georgia,gate_aux,target thresholds only,n_pos,603.5714285714286,7
+georgia,residual network,Platt scaling and target thresholds,n_pos,603.5714285714286,7
+georgia,residual network,no adaptation,n_pos,603.5714285714286,7
+georgia,residual network,"raw scores adjusted for prevalence, source thresholds",n_pos,603.5714285714286,7
+georgia,residual network,target thresholds only,n_pos,603.5714285714286,7
+ptb10,attention,Platt scaling and target thresholds,n_pos,75.57142857142857,7
+ptb10,attention,no adaptation,n_pos,75.57142857142857,7
+ptb10,attention,"raw scores adjusted for prevalence, source thresholds",n_pos,75.57142857142857,7
+ptb10,attention,target thresholds only,n_pos,75.57142857142857,7
+ptb10,gate,Platt scaling and target thresholds,n_pos,75.57142857142857,7
+ptb10,gate,no adaptation,n_pos,75.57142857142857,7
+ptb10,gate,"raw scores adjusted for prevalence, source thresholds",n_pos,75.57142857142857,7
+ptb10,gate,target thresholds only,n_pos,75.57142857142857,7
+ptb10,gate_aux,Platt scaling and target thresholds,n_pos,75.57142857142857,7
+ptb10,gate_aux,no adaptation,n_pos,75.57142857142857,7
+ptb10,gate_aux,"raw scores adjusted for prevalence, source thresholds",n_pos,75.57142857142857,7
+ptb10,gate_aux,target thresholds only,n_pos,75.57142857142857,7
+ptb10,residual network,Platt scaling and target thresholds,n_pos,75.57142857142857,7
+ptb10,residual network,no adaptation,n_pos,75.57142857142857,7
+ptb10,residual network,"raw scores adjusted for prevalence, source thresholds",n_pos,75.57142857142857,7
+ptb10,residual network,target thresholds only,n_pos,75.57142857142857,7
+georgia,attention,Platt scaling and target thresholds,sensitivity,0.5488212432918893,7
+georgia,attention,no adaptation,sensitivity,0.5069373600338138,7
+georgia,attention,"raw scores adjusted for prevalence, source thresholds",sensitivity,0.5240524618549739,7
+georgia,attention,target thresholds only,sensitivity,0.5488212432918893,7
+georgia,gate,Platt scaling and target thresholds,sensitivity,0.5268691949441483,7
+georgia,gate,no adaptation,sensitivity,0.5058662830006604,7
+georgia,gate,"raw scores adjusted for prevalence, source thresholds",sensitivity,0.5239170734756291,7
+georgia,gate,target thresholds only,sensitivity,0.5268691949441483,7
+georgia,gate_aux,Platt scaling and target thresholds,sensitivity,0.554278139914831,7
+georgia,gate_aux,no adaptation,sensitivity,0.4837793574075728,7
+georgia,gate_aux,"raw scores adjusted for prevalence, source thresholds",sensitivity,0.49451730187296794,7
+georgia,gate_aux,target thresholds only,sensitivity,0.554278139914831,7
+georgia,residual network,Platt scaling and target thresholds,sensitivity,0.5819688809246969,7
+georgia,residual network,no adaptation,sensitivity,0.5607327934256152,7
+georgia,residual network,"raw scores adjusted for prevalence, source thresholds",sensitivity,0.5667322965449049,7
+georgia,residual network,target thresholds only,sensitivity,0.5819688809246969,7
+ptb10,attention,Platt scaling and target thresholds,sensitivity,0.3481022746573203,7
+ptb10,attention,no adaptation,sensitivity,0.4748519655654076,7
+ptb10,attention,"raw scores adjusted for prevalence, source thresholds",sensitivity,0.3611719488917312,7
+ptb10,attention,target thresholds only,sensitivity,0.3481022746573203,7
+ptb10,gate,Platt scaling and target thresholds,sensitivity,0.3763438712698556,7
+ptb10,gate,no adaptation,sensitivity,0.5044667828690116,7
+ptb10,gate,"raw scores adjusted for prevalence, source thresholds",sensitivity,0.3931720780144037,7
+ptb10,gate,target thresholds only,sensitivity,0.3763438712698556,7
+ptb10,gate_aux,Platt scaling and target thresholds,sensitivity,0.36046922447735014,7
+ptb10,gate_aux,no adaptation,sensitivity,0.45422487115606336,7
+ptb10,gate_aux,"raw scores adjusted for prevalence, source thresholds",sensitivity,0.35824824195529803,7
+ptb10,gate_aux,target thresholds only,sensitivity,0.36046922447735014,7
+ptb10,residual network,Platt scaling and target thresholds,sensitivity,0.47872643951240945,7
+ptb10,residual network,no adaptation,sensitivity,0.5503260017524186,7
+ptb10,residual network,"raw scores adjusted for prevalence, source thresholds",sensitivity,0.5232261582032162,7
+ptb10,residual network,target thresholds only,sensitivity,0.47872643951240945,7
+georgia,attention,Platt scaling and target thresholds,specificity,0.8842096845695858,7
+georgia,attention,no adaptation,specificity,0.9146179699212665,7
+georgia,attention,"raw scores adjusted for prevalence, source thresholds",specificity,0.9149166368792728,7
+georgia,attention,target thresholds only,specificity,0.8842096845695858,7
+georgia,gate,Platt scaling and target thresholds,specificity,0.88170151863699,7
+georgia,gate,no adaptation,specificity,0.9059345843431562,7
+georgia,gate,"raw scores adjusted for prevalence, source thresholds",specificity,0.902447860364502,7
+georgia,gate,target thresholds only,specificity,0.88170151863699,7
+georgia,gate_aux,Platt scaling and target thresholds,specificity,0.8786218014943676,7
+georgia,gate_aux,no adaptation,specificity,0.9207312852532309,7
+georgia,gate_aux,"raw scores adjusted for prevalence, source thresholds",specificity,0.9242077275403846,7
+georgia,gate_aux,target thresholds only,specificity,0.8786218014943676,7
+georgia,residual network,Platt scaling and target thresholds,specificity,0.8920228633332027,7
+georgia,residual network,no adaptation,specificity,0.9361428664916688,7
+georgia,residual network,"raw scores adjusted for prevalence, source thresholds",specificity,0.934700856837438,7
+georgia,residual network,target thresholds only,specificity,0.8920228633332027,7
+ptb10,attention,Platt scaling and target thresholds,specificity,0.9619685746151438,7
+ptb10,attention,no adaptation,specificity,0.9277412156584827,7
+ptb10,attention,"raw scores adjusted for prevalence, source thresholds",specificity,0.9599357598700625,7
+ptb10,attention,target thresholds only,specificity,0.9619685746151438,7
+ptb10,gate,Platt scaling and target thresholds,specificity,0.9546749652477431,7
+ptb10,gate,no adaptation,specificity,0.9163835720787274,7
+ptb10,gate,"raw scores adjusted for prevalence, source thresholds",specificity,0.949734854812684,7
+ptb10,gate,target thresholds only,specificity,0.9546749652477431,7
+ptb10,gate_aux,Platt scaling and target thresholds,specificity,0.9599236147448517,7
+ptb10,gate_aux,no adaptation,specificity,0.9291120682892481,7
+ptb10,gate_aux,"raw scores adjusted for prevalence, source thresholds",specificity,0.9617045785155385,7
+ptb10,gate_aux,target thresholds only,specificity,0.9599236147448517,7
+ptb10,residual network,Platt scaling and target thresholds,specificity,0.9477648420790336,7
+ptb10,residual network,no adaptation,specificity,0.9378560948580132,7
+ptb10,residual network,"raw scores adjusted for prevalence, source thresholds",specificity,0.9444853613004216,7
+ptb10,residual network,target thresholds only,specificity,0.9477648420790336,7
+georgia,attention,Platt scaling and target thresholds,ppv,0.3718182346659252,7
+georgia,attention,no adaptation,ppv,0.32591706753566896,7
+georgia,attention,"raw scores adjusted for prevalence, source thresholds",ppv,0.34602014862023334,7
+georgia,attention,target thresholds only,ppv,0.3718182346659252,7
+georgia,gate,Platt scaling and target thresholds,ppv,0.3598446607390115,7
+georgia,gate,no adaptation,ppv,0.31022823868579563,7
+georgia,gate,"raw scores adjusted for prevalence, source thresholds",ppv,0.3333562864168057,7
+georgia,gate,target thresholds only,ppv,0.3598446607390115,7
+georgia,gate_aux,Platt scaling and target thresholds,ppv,0.3640609838666483,7
+georgia,gate_aux,no adaptation,ppv,0.32882498506117086,7
+georgia,gate_aux,"raw scores adjusted for prevalence, source thresholds",ppv,0.3451012765304576,7
+georgia,gate_aux,target thresholds only,ppv,0.3640609838666483,7
+georgia,residual network,Platt scaling and target thresholds,ppv,0.4702395587918669,7
+georgia,residual network,no adaptation,ppv,0.44421371192157266,7
+georgia,residual network,"raw scores adjusted for prevalence, source thresholds",ppv,0.4516608724876133,7
+georgia,residual network,target thresholds only,ppv,0.4702395587918669,7
+ptb10,attention,Platt scaling and target thresholds,ppv,0.3184960349343406,7
+ptb10,attention,no adaptation,ppv,0.2271866720190359,7
+ptb10,attention,"raw scores adjusted for prevalence, source thresholds",ppv,0.296583512915309,7
+ptb10,attention,target thresholds only,ppv,0.3184960349343406,7
+ptb10,gate,Platt scaling and target thresholds,ppv,0.33080268013438846,6
+ptb10,gate,no adaptation,ppv,0.22022159294435353,7
+ptb10,gate,"raw scores adjusted for prevalence, source thresholds",ppv,0.2898390250041628,7
+ptb10,gate,target thresholds only,ppv,0.33080268013438846,6
+ptb10,gate_aux,Platt scaling and target thresholds,ppv,0.3092578002776611,7
+ptb10,gate_aux,no adaptation,ppv,0.22490861248413344,7
+ptb10,gate_aux,"raw scores adjusted for prevalence, source thresholds",ppv,0.2935620218434386,7
+ptb10,gate_aux,target thresholds only,ppv,0.3092578002776611,7
+ptb10,residual network,Platt scaling and target thresholds,ppv,0.3334406439258935,7
+ptb10,residual network,no adaptation,ppv,0.29894362502470617,7
+ptb10,residual network,"raw scores adjusted for prevalence, source thresholds",ppv,0.3275058088804835,7
+ptb10,residual network,target thresholds only,ppv,0.3334406439258935,7
+georgia,attention,Platt scaling and target thresholds,npv,0.9682569773017591,7
+georgia,attention,no adaptation,npv,0.970545163914494,7
+georgia,attention,"raw scores adjusted for prevalence, source thresholds",npv,0.9703815389738384,7
+georgia,attention,target thresholds only,npv,0.9682569773017591,7
+georgia,gate,Platt scaling and target thresholds,npv,0.9672170685760741,7
+georgia,gate,no adaptation,npv,0.9707416357718245,7
+georgia,gate,"raw scores adjusted for prevalence, source thresholds",npv,0.9705649302715267,7
+georgia,gate,target thresholds only,npv,0.9672170685760741,7
+georgia,gate_aux,Platt scaling and target thresholds,npv,0.9680156441184729,7
+georgia,gate_aux,no adaptation,npv,0.9693005934964412,7
+georgia,gate_aux,"raw scores adjusted for prevalence, source thresholds",npv,0.9686577483290325,7
+georgia,gate_aux,target thresholds only,npv,0.9680156441184729,7
+georgia,residual network,Platt scaling and target thresholds,npv,0.9749802833240608,7
+georgia,residual network,no adaptation,npv,0.9761737705865086,7
+georgia,residual network,"raw scores adjusted for prevalence, source thresholds",npv,0.9758614468898121,7
+georgia,residual network,target thresholds only,npv,0.9749802833240608,7
+ptb10,attention,Platt scaling and target thresholds,npv,0.9792138426145126,7
+ptb10,attention,no adaptation,npv,0.9830424008625795,7
+ptb10,attention,"raw scores adjusted for prevalence, source thresholds",npv,0.9788041741445684,7
+ptb10,attention,target thresholds only,npv,0.9792138426145126,7
+ptb10,gate,Platt scaling and target thresholds,npv,0.9800569121638111,7
+ptb10,gate,no adaptation,npv,0.9834638323468547,7
+ptb10,gate,"raw scores adjusted for prevalence, source thresholds",npv,0.9793676523285134,7
+ptb10,gate,target thresholds only,npv,0.9800569121638111,7
+ptb10,gate_aux,Platt scaling and target thresholds,npv,0.9796379979253184,7
+ptb10,gate_aux,no adaptation,npv,0.9828108831836865,7
+ptb10,gate_aux,"raw scores adjusted for prevalence, source thresholds",npv,0.9789519450539476,7
+ptb10,gate_aux,target thresholds only,npv,0.9796379979253184,7
+ptb10,residual network,Platt scaling and target thresholds,npv,0.9834196677571373,7
+ptb10,residual network,no adaptation,npv,0.9862840252415576,7
+ptb10,residual network,"raw scores adjusted for prevalence, source thresholds",npv,0.9850244091949294,7
+ptb10,residual network,target thresholds only,npv,0.9834196677571373,7
+georgia,attention,Platt scaling and target thresholds,f1,0.4158950727881302,7
+georgia,attention,no adaptation,f1,0.35805837337892693,7
+georgia,attention,"raw scores adjusted for prevalence, source thresholds",f1,0.39604373143996285,7
+georgia,attention,target thresholds only,f1,0.4158950727881302,7
+georgia,gate,Platt scaling and target thresholds,f1,0.4040126933336604,7
+georgia,gate,no adaptation,f1,0.35243446136819057,7
+georgia,gate,"raw scores adjusted for prevalence, source thresholds",f1,0.38367298233077457,7
+georgia,gate,target thresholds only,f1,0.4040126933336604,7
+georgia,gate_aux,Platt scaling and target thresholds,f1,0.40987594876192374,7
+georgia,gate_aux,no adaptation,f1,0.34077120686073453,7
+georgia,gate_aux,"raw scores adjusted for prevalence, source thresholds",f1,0.38378318438853315,7
+georgia,gate_aux,target thresholds only,f1,0.40987594876192374,7
+georgia,residual network,Platt scaling and target thresholds,f1,0.4883000183606735,7
+georgia,residual network,no adaptation,f1,0.46899517903074395,7
+georgia,residual network,"raw scores adjusted for prevalence, source thresholds",f1,0.48094467901077526,7
+georgia,residual network,target thresholds only,f1,0.4883000183606735,7
+ptb10,attention,Platt scaling and target thresholds,f1,0.31164328590540397,7
+ptb10,attention,no adaptation,f1,0.26842020536764105,7
+ptb10,attention,"raw scores adjusted for prevalence, source thresholds",f1,0.3052068342118544,7
+ptb10,attention,target thresholds only,f1,0.31164328590540397,7
+ptb10,gate,Platt scaling and target thresholds,f1,0.31032620429105434,7
+ptb10,gate,no adaptation,f1,0.2697166058253721,7
+ptb10,gate,"raw scores adjusted for prevalence, source thresholds",f1,0.30352971091019854,7
+ptb10,gate,target thresholds only,f1,0.31032620429105434,7
+ptb10,gate_aux,Platt scaling and target thresholds,f1,0.3134783992249958,7
+ptb10,gate_aux,no adaptation,f1,0.25586870526389366,7
+ptb10,gate_aux,"raw scores adjusted for prevalence, source thresholds",f1,0.2950244217688645,7
+ptb10,gate_aux,target thresholds only,f1,0.3134783992249958,7
+ptb10,residual network,Platt scaling and target thresholds,f1,0.36437929418662307,7
+ptb10,residual network,no adaptation,f1,0.3542633052073555,7
+ptb10,residual network,"raw scores adjusted for prevalence, source thresholds",f1,0.3684873933025575,7
+ptb10,residual network,target thresholds only,f1,0.36437929418662307,7
+georgia,attention,Platt scaling and target thresholds,accuracy,0.8650791721647337,7
+georgia,attention,no adaptation,accuracy,0.8949006875477464,7
+georgia,attention,"raw scores adjusted for prevalence, source thresholds",accuracy,0.8950170150704909,7
+georgia,attention,target thresholds only,accuracy,0.8650791721647337,7
+georgia,gate,Platt scaling and target thresholds,accuracy,0.8621935551079937,7
+georgia,gate,no adaptation,accuracy,0.887403639141607,7
+georgia,gate,"raw scores adjusted for prevalence, source thresholds",accuracy,0.8840179873602334,7
+georgia,gate,target thresholds only,accuracy,0.8621935551079937,7
+georgia,gate_aux,Platt scaling and target thresholds,accuracy,0.8596499756927564,7
+georgia,gate_aux,no adaptation,accuracy,0.8990016667824154,7
+georgia,gate_aux,"raw scores adjusted for prevalence, source thresholds",accuracy,0.9016615737203972,7
+georgia,gate_aux,target thresholds only,accuracy,0.8596499756927564,7
+georgia,residual network,Platt scaling and target thresholds,accuracy,0.877651225779568,7
+georgia,residual network,no adaptation,accuracy,0.9186471282727967,7
+georgia,residual network,"raw scores adjusted for prevalence, source thresholds",accuracy,0.9171192443919717,7
+georgia,residual network,target thresholds only,accuracy,0.877651225779568,7
+ptb10,attention,Platt scaling and target thresholds,accuracy,0.9438190562849343,7
+ptb10,attention,no adaptation,accuracy,0.9140582347588717,7
+ptb10,attention,"raw scores adjusted for prevalence, source thresholds",accuracy,0.9412712855842973,7
+ptb10,attention,target thresholds only,accuracy,0.9438190562849343,7
+ptb10,gate,Platt scaling and target thresholds,accuracy,0.9376966073053425,7
+ptb10,gate,no adaptation,accuracy,0.9034901858832705,7
+ptb10,gate,"raw scores adjusted for prevalence, source thresholds",accuracy,0.9320226179643832,7
+ptb10,gate,target thresholds only,accuracy,0.9376966073053425,7
+ptb10,gate_aux,Platt scaling and target thresholds,accuracy,0.942324190822826,7
+ptb10,gate_aux,no adaptation,accuracy,0.9150396464318211,7
+ptb10,gate_aux,"raw scores adjusted for prevalence, source thresholds",accuracy,0.9430326270635643,7
+ptb10,gate_aux,target thresholds only,accuracy,0.942324190822826,7
+ptb10,residual network,Platt scaling and target thresholds,accuracy,0.9342259196672299,7
+ptb10,residual network,no adaptation,accuracy,0.927024567788899,7
+ptb10,residual network,"raw scores adjusted for prevalence, source thresholds",accuracy,0.9322890939815417,7
+ptb10,residual network,target thresholds only,accuracy,0.9342259196672299,7
+georgia,attention,Platt scaling and target thresholds,brier,0.041917716522423876,7
+georgia,attention,no adaptation,brier,0.1315377842102732,7
+georgia,attention,"raw scores adjusted for prevalence, source thresholds",brier,0.134474262183342,7
+georgia,attention,target thresholds only,brier,0.1315377842102732,7
+georgia,gate,Platt scaling and target thresholds,brier,0.04240105236288157,7
+georgia,gate,no adaptation,brier,0.13717078353677478,7
+georgia,gate,"raw scores adjusted for prevalence, source thresholds",brier,0.14139973002239178,7
+georgia,gate,target thresholds only,brier,0.13717078353677478,7
+georgia,gate_aux,Platt scaling and target thresholds,brier,0.042175421149559675,7
+georgia,gate_aux,no adaptation,brier,0.13170508423021862,7
+georgia,gate_aux,"raw scores adjusted for prevalence, source thresholds",brier,0.13498403004016019,7
+georgia,gate_aux,target thresholds only,brier,0.13170508423021862,7
+georgia,residual network,Platt scaling and target thresholds,brier,0.03160029176854134,7
+georgia,residual network,no adaptation,brier,0.08831207140215805,7
+georgia,residual network,"raw scores adjusted for prevalence, source thresholds",brier,0.0919019839879155,7
+georgia,residual network,target thresholds only,brier,0.08831207140215805,7
+ptb10,attention,Platt scaling and target thresholds,brier,0.025022363121637185,7
+ptb10,attention,no adaptation,brier,0.11082557876195227,7
+ptb10,attention,"raw scores adjusted for prevalence, source thresholds",brier,0.07869757436185298,7
+ptb10,attention,target thresholds only,brier,0.11082557876195227,7
+ptb10,gate,Platt scaling and target thresholds,brier,0.02490082300370795,7
+ptb10,gate,no adaptation,brier,0.11971940344997815,7
+ptb10,gate,"raw scores adjusted for prevalence, source thresholds",brier,0.08662748440725218,7
+ptb10,gate,target thresholds only,brier,0.11971940344997815,7
+ptb10,gate_aux,Platt scaling and target thresholds,brier,0.02501580248341031,7
+ptb10,gate_aux,no adaptation,brier,0.11309890220207827,7
+ptb10,gate_aux,"raw scores adjusted for prevalence, source thresholds",brier,0.08126334618352211,7
+ptb10,gate_aux,target thresholds only,brier,0.11309890220207827,7
+ptb10,residual network,Platt scaling and target thresholds,brier,0.02228129210296668,7
+ptb10,residual network,no adaptation,brier,0.0808052070971046,7
+ptb10,residual network,"raw scores adjusted for prevalence, source thresholds",brier,0.07293063052243533,7
+ptb10,residual network,target thresholds only,brier,0.0808052070971046,7
+georgia,attention,Platt scaling and target thresholds,slope,0.8308379802705038,7
+georgia,attention,no adaptation,slope,0.5839592152245668,7
+georgia,attention,"raw scores adjusted for prevalence, source thresholds",slope,0.5839592152245668,7
+georgia,attention,target thresholds only,slope,0.5839592152245668,7
+georgia,gate,Platt scaling and target thresholds,slope,0.7770269835992158,7
+georgia,gate,no adaptation,slope,0.5702259630047786,7
+georgia,gate,"raw scores adjusted for prevalence, source thresholds",slope,0.5702259630047787,7
+georgia,gate,target thresholds only,slope,0.5702259630047786,7
+georgia,gate_aux,Platt scaling and target thresholds,slope,0.8352693810693024,7
+georgia,gate_aux,no adaptation,slope,0.5639182963512948,7
+georgia,gate_aux,"raw scores adjusted for prevalence, source thresholds",slope,0.5639182963512951,7
+georgia,gate_aux,target thresholds only,slope,0.5639182963512948,7
+georgia,residual network,Platt scaling and target thresholds,slope,1.0623467946635785,7
+georgia,residual network,no adaptation,slope,0.3728335502763644,7
+georgia,residual network,"raw scores adjusted for prevalence, source thresholds",slope,0.3728335502763635,7
+georgia,residual network,target thresholds only,slope,0.3728335502763644,7
+ptb10,attention,Platt scaling and target thresholds,slope,1.00928242164926,7
+ptb10,attention,no adaptation,slope,0.603458620871338,7
+ptb10,attention,"raw scores adjusted for prevalence, source thresholds",slope,0.603458620871338,7
+ptb10,attention,target thresholds only,slope,0.603458620871338,7
+ptb10,gate,Platt scaling and target thresholds,slope,1.070978511383402,7
+ptb10,gate,no adaptation,slope,0.5951558664812345,7
+ptb10,gate,"raw scores adjusted for prevalence, source thresholds",slope,0.5951558664812344,7
+ptb10,gate,target thresholds only,slope,0.5951558664812345,7
+ptb10,gate_aux,Platt scaling and target thresholds,slope,1.0242532355197222,7
+ptb10,gate_aux,no adaptation,slope,0.5986304290880631,7
+ptb10,gate_aux,"raw scores adjusted for prevalence, source thresholds",slope,0.5986304290880629,7
+ptb10,gate_aux,target thresholds only,slope,0.5986304290880631,7
+ptb10,residual network,Platt scaling and target thresholds,slope,1.1410966827535651,7
+ptb10,residual network,no adaptation,slope,0.35714153205225246,7
+ptb10,residual network,"raw scores adjusted for prevalence, source thresholds",slope,0.3571415320522523,7
+ptb10,residual network,target thresholds only,slope,0.35714153205225246,7
+georgia,attention,Platt scaling and target thresholds,intercept,-0.4677241688518519,7
+georgia,attention,no adaptation,intercept,-2.5775051266616704,7
+georgia,attention,"raw scores adjusted for prevalence, source thresholds",intercept,-2.451765016324036,7
+georgia,attention,target thresholds only,intercept,-2.5775051266616704,7
+georgia,gate,Platt scaling and target thresholds,intercept,-0.6384235328168594,7
+georgia,gate,no adaptation,intercept,-2.651371542287062,7
+georgia,gate,"raw scores adjusted for prevalence, source thresholds",intercept,-2.5225151032468225,7
+georgia,gate,target thresholds only,intercept,-2.651371542287062,7
+georgia,gate_aux,Platt scaling and target thresholds,intercept,-0.4646239113562178,7
+georgia,gate_aux,no adaptation,intercept,-2.5453637461275305,7
+georgia,gate_aux,"raw scores adjusted for prevalence, source thresholds",intercept,-2.4277377235258664,7
+georgia,gate_aux,target thresholds only,intercept,-2.5453637461275305,7
+georgia,residual network,Platt scaling and target thresholds,intercept,0.23939961565727047,7
+georgia,residual network,no adaptation,intercept,-2.3185978402360257,7
+georgia,residual network,"raw scores adjusted for prevalence, source thresholds",intercept,-2.220357036131294,7
+georgia,residual network,target thresholds only,intercept,-2.3185978402360257,7
+ptb10,attention,Platt scaling and target thresholds,intercept,0.17582142823847605,7
+ptb10,attention,no adaptation,intercept,-3.166872465480462,7
+ptb10,attention,"raw scores adjusted for prevalence, source thresholds",intercept,-2.513879876716976,7
+ptb10,attention,target thresholds only,intercept,-3.166872465480462,7
+ptb10,gate,Platt scaling and target thresholds,intercept,0.36590007414167486,7
+ptb10,gate,no adaptation,intercept,-3.256553753338337,7
+ptb10,gate,"raw scores adjusted for prevalence, source thresholds",intercept,-2.5694185621262835,7
+ptb10,gate,target thresholds only,intercept,-3.256553753338337,7
+ptb10,gate_aux,Platt scaling and target thresholds,intercept,0.17218492565320798,7
+ptb10,gate_aux,no adaptation,intercept,-3.2196867481642335,7
+ptb10,gate_aux,"raw scores adjusted for prevalence, source thresholds",intercept,-2.5642248878694605,7
+ptb10,gate_aux,target thresholds only,intercept,-3.2196867481642335,7
+ptb10,residual network,Platt scaling and target thresholds,intercept,0.4530202431957942,7
+ptb10,residual network,no adaptation,intercept,-2.899271692004287,7
+ptb10,residual network,"raw scores adjusted for prevalence, source thresholds",intercept,-2.5396626433249607,7
+ptb10,residual network,target thresholds only,intercept,-2.899271692004287,7
+georgia,attention,Platt scaling and target thresholds,ece,0.009190738998484995,7
+georgia,attention,no adaptation,ece,0.17591997096534454,7
+georgia,attention,"raw scores adjusted for prevalence, source thresholds",ece,0.17908246511445142,7
+georgia,attention,target thresholds only,ece,0.17591997096534454,7
+georgia,gate,Platt scaling and target thresholds,ece,0.008654497553549028,7
+georgia,gate,no adaptation,ece,0.1817960414750419,7
+georgia,gate,"raw scores adjusted for prevalence, source thresholds",ece,0.18561407150010337,7
+georgia,gate,target thresholds only,ece,0.1817960414750419,7
+georgia,gate_aux,Platt scaling and target thresholds,ece,0.008397721537334575,7
+georgia,gate_aux,no adaptation,ece,0.17420783335228454,7
+georgia,gate_aux,"raw scores adjusted for prevalence, source thresholds",ece,0.17788502722555594,7
+georgia,gate_aux,target thresholds only,ece,0.17420783335228454,7
+georgia,residual network,Platt scaling and target thresholds,ece,0.007870013043980092,7
+georgia,residual network,no adaptation,ece,0.10225676930171088,7
+georgia,residual network,"raw scores adjusted for prevalence, source thresholds",ece,0.10509178616947391,7
+georgia,residual network,target thresholds only,ece,0.10225676930171088,7
+ptb10,attention,Platt scaling and target thresholds,ece,0.004696181191510701,7
+ptb10,attention,no adaptation,ece,0.15834076403547961,7
+ptb10,attention,"raw scores adjusted for prevalence, source thresholds",ece,0.11532549773984976,7
+ptb10,attention,target thresholds only,ece,0.15834076403547961,7
+ptb10,gate,Platt scaling and target thresholds,ece,0.004795472724682741,7
+ptb10,gate,no adaptation,ece,0.1651816731858673,7
+ptb10,gate,"raw scores adjusted for prevalence, source thresholds",ece,0.12243840234423731,7
+ptb10,gate,target thresholds only,ece,0.1651816731858673,7
+ptb10,gate_aux,Platt scaling and target thresholds,ece,0.004393249482726147,7
+ptb10,gate_aux,no adaptation,ece,0.1607651524571696,7
+ptb10,gate_aux,"raw scores adjusted for prevalence, source thresholds",ece,0.11819132065239846,7
+ptb10,gate_aux,target thresholds only,ece,0.1607651524571696,7
+ptb10,residual network,Platt scaling and target thresholds,ece,0.005030291237855501,7
+ptb10,residual network,no adaptation,ece,0.09471189659851383,7
+ptb10,residual network,"raw scores adjusted for prevalence, source thresholds",ece,0.0833503501017404,7
+ptb10,residual network,target thresholds only,ece,0.09471189659851383,7

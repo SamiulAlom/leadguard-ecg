@@ -1,0 +1,17 @@
+{
+ "freeze_sha256": "725a766dc2942ea99320389ba5e655a13716296f9d59bc442e01f2059b9faa22",
+ "files": {
+  "clean_georgia_100.npz": {
+   "bytes": 158900390,
+   "sha256": "c76bc5a1ed641aff05265cf028eeb9499a3667d84169b10d60877516fb4a13b0"
+  },
+  "clean_georgia_500.npz": {
+   "bytes": 20588252,
+   "sha256": "db070db02a85be00fc216f27838d471bdabe32357df4eda1360284b489e89a57"
+  },
+  "index.npz": {
+   "bytes": 59966,
+   "sha256": "b5398b6b2a7619c91d9d2b9d876c2465b96affee57a33790db779f3dbd92aa47"
+  }
+ }
+}

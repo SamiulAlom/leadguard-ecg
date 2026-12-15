@@ -1,0 +1,19 @@
+{
+ "build_nb.py": "6f4dac4f547ad42a8440eb19711c2a91cc5519873629959e0eb9ba730b2d80d2",
+ "lgeval.py": "c84f7b9ed67ce6a396b8034098eea027cea80d4b3d4c1dbe9beeb9fc2597f585",
+ "lglib.py": "74166e3fbbead132f676ea17c3462d93018de1bdafaf916a16585896d4cc5a15",
+ "lgstats.py": "a507585914dac95f6b246ccaedaff8b2090da6961bda1e4dedfcbd3d7702a40e",
+ "lgtrain.py": "30fb135c7bfdd9eefd88cdba96d8e0b924c34e81cc1d3ee174edc789a78a4cf0",
+ "src_00_codetest.py": "c282330fc363b9ff949d4dfbe8e3781322b8710e73c489580b28f2855b289e2b",
+ "src_01_data_audit.py": "5776dcad4f062bbfd01340da57eb608baacd32635d24ffcb3247186cf2d5c482",
+ "src_01b_demographics.py": "1b0abc466049bc66d9a9fae51b9259265bc53395fbbc0b76b8b91a2a66609d09",
+ "src_02_smoke.py": "d57f25a2065eab21506b2b13d144e977184a986e2d03fae1fe858ed9fa5ff5fa",
+ "src_03_training.py": "a9c0c626a193eb90d9ed697bc0308090418af9e5b5104ca998121a50a9490c7e",
+ "src_03c_colab.py": "81f7a45fd0d0d7525d5f61131ae1f9fd5b25c8252e5b0f28ef637e4bae393635",
+ "src_04_evaluation.py": "7f44fe35171ed1cf55d74ceefcfb22bc0ad7c795c928d2f7a36703eea267d711",
+ "src_05_georgia.py": "854bb179b7de218bf5619c9893a45c30f38d406dd42ab8af7a9d4ae5be1668d3",
+ "src_06_statistics.py": "5c1c8467b3fcfbb34eb7bc8887c263cce0260aca3b557c716647b609ccbab5c6",
+ "prior_outputs/r01/data_files.json": "66d23d00b62a5c7d5c26459e365aa62933295b21cad6fed35960a663548a94ff",
+ "prior_outputs/r03/training_runs.csv": "be8b921835c6761c2d675400d2fc6d9ae1deb416cd33fe819275b37a9818ef7e",
+ "prior_outputs/r03/validation_thresholds.csv": "d6e9976ad7078eb3eb7777fe930a392a41e4aa4b6eb37adee1a2bd7cd6f86427"
+}

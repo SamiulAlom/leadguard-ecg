@@ -126,9 +126,9 @@ run description and loads the weights.
 | `results/r03` | Training: one row per run (`training_runs.csv`), epoch-by-epoch history, validation thresholds, status and worker logs |
 | `results/r05_headers` | Format properties of the Georgia headers (no labels) |
 | `results/r06_internal` | Statistics on the Chapman-Shaoxing test records and PTB-XL fold 10: all metrics with intervals (`metrics_all.csv`), contrasts between arms, corruption batteries, calibration, confusion counts, curves, lead weights, explanation tests, adaptation analysis, label and quality sensitivity, secondary tests, and `freeze.json` |
-
-The Georgia evaluation (`results/r05`) and the final statistics (`results/r06`) are not in this release yet; no
-Georgia result is reported here.
+| `results/r04` | Metrics per run and target on the clean test data, and detection of the corrupted leads |
+| `results/r05` | Georgia: records at each selection step, label counts, decoder check, metrics per run and target |
+| `results/r06` | Final statistics: the tables of `r06_internal` with the Georgia results added. The manuscript uses these tables |
 
 ## Citation and licence
 

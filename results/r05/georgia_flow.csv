@@ -1,0 +1,10 @@
+step,records
+records listed,10344
+"12 leads, 500 Hz, exactly 10 s, finite signals",10286
+signal agrees with the first samples in the header,10286
+with a diagnosis field,10286
+of these: lead order changed to I ... V6,0
+of these: header checksum differs,0
+of these: no signal in any lead,0
+of these: in a group of exact copies,180
+of these: adaptation records,2058

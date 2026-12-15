@@ -74,7 +74,7 @@ def fig_realistic():
     letters(axes); legend(fig, axes[0, 0], 3); finish(fig, "fig_realistic")
 
 def fig_weights():
-    w = T("aggregation_weights"); w = w[(w.kind == "shared_early") & w.typical_ratio.notna()]; pick = [c for c in dict.fromkeys(w.condition) if c in NICE or c.endswith(("_1_0", "_3_0"))]
+    w = T("aggregation_weights"); w = w[(w.kind == "shared_early") & w.typical_ratio.notna()]; pick = [c for c in dict.fromkeys(w.condition) if c in NICE or c.endswith(("_1_-6", "_3_-6"))]
     sup = T("corruption_score_by_target"); sup = sup[(sup.arm == "gate_aux") & (sup.cohort == "chapman")].set_index("target").loc[TARGETS]
     fig, (a, b) = plt.subplots(1, 2, figsize=(W, 3.4), layout="constrained", gridspec_kw=dict(width_ratios=[1.3, 1])); kind = {"em": "Electrode", "ma": "Muscle", "bw": "Baseline"}
     name = lambda c: NICE[c].replace("\n", " ") if c in NICE else f"{kind[c[:2]]} noise, {c.split('_')[1]} lead{'s' if c.split('_')[1] != '1' else ''}" if c[:2] in kind else c.replace("_", " ")
@@ -85,6 +85,10 @@ def fig_weights():
     for s, lo, hi, dx, col, mk, lab in (("c_positive", "c_positive_low", "c_positive_high", -.12, "#B04A5A", "o", "With the finding"), ("c_negative", "c_negative_low", "c_negative_high", .12, "#6B7A74", "s", "Without the finding")): b.errorbar(x + dx, sup[s], yerr=np.abs([sup[s] - sup[lo], sup[hi] - sup[s]]), fmt=mk, color=col, ms=4, lw=1, label=lab)
     b.set_xticks(x, TARGETS, rotation=45, ha="right"); b.set_ylabel("Mean corruption score, clean ECGs"); b.set_title("Clean ECGs"); b.set_ylim(0, 1.3 * sup[["c_positive_high", "c_negative_high"]].max().max()); b.legend(loc="upper right"); letters((a, b)); h, l = a.get_legend_handles_labels(); fig.legend(h, l, loc="outside lower center", ncol=3); finish(fig, "fig_weights")
 
+def edge_labels(ax):
+    """0 starts at the left edge and 1 ends at the right edge, so labels of neighbouring panels do not read as 10."""
+    a, b = ax.xaxis.get_major_ticks(2)[:2]; a.label1.set_ha("left"); b.label1.set_ha("right")
+
 def fig_roc(kind="tpr", name="fig_roc"):
     c = T("curves"); m = T("metrics_all"); co = [k for k in COHORT if k in set(c.cohort)]; fig, axes = plt.subplots(len(co), 7, figsize=(W + .6, 1.15 * len(co) + .45), sharex=True, sharey=True, layout="constrained", squeeze=False)
     for r, k in enumerate(co):
@@ -92,19 +96,19 @@ def fig_roc(kind="tpr", name="fig_roc"):
             ax = axes[r, j]; ax.set_box_aspect(1); q = c[(c.cohort == k) & (c.target == t)]
             if kind == "tpr": ax.plot([0, 1], [0, 1], color=GRID, lw=.8)
             for a in ("attention", "gate_aux", "residual network"): d = q[q.model == a]; ax.plot(d.grid, d[kind], color=ARM[a][1], ls=ARM[a][3], lw=1, label=ARM[a][0])
-            v = m[(m.cohort == k) & (m.target == t) & (m.model == "gate_aux") & (m.metric == ("auroc" if kind == "tpr" else "ap"))].value.iloc[0]; ax.text(.97, .05 if kind == "tpr" else .88, f"{v:.2f}", transform=ax.transAxes, ha="right", fontsize=6.5, color=ARM["gate_aux"][1])
+            v = m[(m.cohort == k) & (m.target == t) & (m.model == "gate_aux") & (m.metric == ("auroc" if kind == "tpr" else "ap"))].value.iloc[0]; ax.text(*((.97, .05) if kind == "tpr" else (.6, .4) if v > .6 else (.97, .86)), f"{v:.2f}", transform=ax.transAxes, ha="right", fontsize=6.5, color=ARM["gate_aux"][1])
             if r == 0: ax.set_title(t, loc="center")
             if j == 0: ax.set_ylabel(COHORT[k].replace("–", "–\n").replace("XL ", "XL\n"), fontsize=6.5)
-            ax.set_xticks([0, 1]); ax.set_yticks([0, 1])
+            ax.set_xticks([0, 1]); ax.set_yticks([0, 1]); edge_labels(ax)
     axes[-1, 3].set_xlabel("1 − specificity" if kind == "tpr" else "Recall"); fig.supylabel("Sensitivity" if kind == "tpr" else "Precision", fontsize=7.5); legend(fig, axes[0, 0], 3); finish(fig, name)
 
 def fig_confusion():
-    c = T("confusion_counts"); c = c[c.model == "gate_aux"]; co = [k for k in COHORT if k in set(c.cohort)]; fig, axes = plt.subplots(len(co), 7, figsize=(W + .6, 1.05 * len(co) + .4), layout="constrained", squeeze=False)
+    c = T("confusion_counts"); c = c[c.model == "gate_aux"]; co = [k for k in COHORT if k in set(c.cohort)]; fig, axes = plt.subplots(len(co), 7, figsize=(W + .6, 1.25 * len(co) + .4), layout="constrained", squeeze=False)
     for r, k in enumerate(co):
         for j, t in enumerate(TARGETS):
             q = c[(c.cohort == k) & (c.target == t)].iloc[0]; M = np.array([[q.tp, q.fn], [q.fp, q.tn]]); N = M / M.sum(1, keepdims=True).clip(1e-9); ax = axes[r, j]; im = ax.imshow(N, cmap="Greens", vmin=0, vmax=1)
             for a in range(2):
-                for b in range(2): ax.text(b, a, f"{N[a, b]*100:.0f}%\n{M[a, b]:,.0f}", ha="center", va="center", fontsize=5.8, color="white" if N[a, b] > .6 else INK)
+                for b in range(2): ax.text(b, a, f"{N[a, b]*100:.0f}%\n{M[a, b]:.0f}", ha="center", va="center", fontsize=7, color="white" if N[a, b] > .6 else INK)
             ax.set_xticks([0, 1], ["+", "−"] if r == len(co) - 1 else ["", ""]); ax.set_yticks([0, 1], ["+", "−"] if j == 0 else ["", ""]); ax.spines[:].set_visible(False); ax.tick_params(length=0)
             if r == 0: ax.set_title(t, loc="center")
             if j == 0: ax.set_ylabel(COHORT[k].replace("–", "–\n").replace("XL ", "XL\n"), fontsize=6.5)
@@ -118,7 +122,7 @@ def fig_reliability():
             for a in ("attention", "gate_aux", "residual network"): d = c[(c.cohort == k) & (c.target == t) & (c.model == a)].sort_values("bin"); ax.plot(d.predicted, d.observed, color=ARM[a][1], ls=ARM[a][3], marker=ARM[a][2], ms=2.5, lw=.9, label=ARM[a][0])
             if r == 0: ax.set_title(t, loc="center")
             if j == 0: ax.set_ylabel(COHORT[k].replace("–", "–\n").replace("XL ", "XL\n"), fontsize=6.5)
-            ax.set_xticks([0, 1]); ax.set_yticks([0, 1])
+            ax.set_xticks([0, 1]); ax.set_yticks([0, 1]); edge_labels(ax)
     axes[-1, 3].set_xlabel("Mean model score"); fig.supylabel("Observed share", fontsize=7.5); legend(fig, axes[0, 0], 3); finish(fig, "fig_reliability")
 
 def fig_targets():

@@ -1,0 +1,10 @@
+{
+ "complete": true,
+ "planned": 109,
+ "finished": 109,
+ "missing": [],
+ "workers_with_errors": [],
+ "gpu": "Tesla T4",
+ "torch": "2.11.0+cu130",
+ "hours": 2.8
+}

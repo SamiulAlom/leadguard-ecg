@@ -1,0 +1,11 @@
+﻿# Versions recorded in the training outputs (results/r03/training_runs.csv, training_status.json):
+torch==2.11.0+cu130
+# Not recorded in the run logs, so left unpinned (the runs used the Kaggle notebook image of December 2026):
+numpy
+scipy
+pandas
+scikit-learn
+openpyxl
+wfdb
+matplotlib
+# torch 2.11.0+cu130 is the CUDA 13.0 build; on a machine without that GPU install the matching torch 2.11.0 build for your platform.

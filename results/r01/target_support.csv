@@ -1,0 +1,36 @@
+cohort,target,records,positive,uncertain,positive_below_full_likelihood
+Chapman training,SB,7167,2726,0,
+Chapman training,AF,7167,1245,316,
+Chapman training,ST,7167,1092,507,
+Chapman training,AVB1,7167,173,133,
+Chapman training,IVCD,7167,161,433,
+Chapman training,LQRSV,7167,177,0,
+Chapman training,Q-wave,7167,167,14,
+Chapman validation,SB,1534,580,0,
+Chapman validation,AF,1534,268,61,
+Chapman validation,ST,1534,236,101,
+Chapman validation,AVB1,1534,37,27,
+Chapman validation,IVCD,1534,38,86,
+Chapman validation,LQRSV,1534,35,0,
+Chapman validation,Q-wave,1534,34,5,
+Chapman test,SB,1533,582,0,
+Chapman test,AF,1533,265,68,
+Chapman test,ST,1533,238,116,
+Chapman test,AVB1,1533,36,29,
+Chapman test,IVCD,1533,36,97,
+Chapman test,LQRSV,1533,37,0,
+Chapman test,Q-wave,1533,34,3,
+PTB-XL fold 9,SB,2183,64,0,0.0
+PTB-XL fold 9,AF,2183,151,5,0.0
+PTB-XL fold 9,ST,2183,83,5,0.0
+PTB-XL fold 9,AVB1,2183,80,27,3.0
+PTB-XL fold 9,IVCD,2183,78,369,0.0
+PTB-XL fold 9,LQRSV,2183,19,0,0.0
+PTB-XL fold 9,Q-wave,2183,55,472,0.0
+PTB-XL fold 10,SB,2198,64,0,0.0
+PTB-XL fold 10,AF,2198,152,5,0.0
+PTB-XL fold 10,ST,2198,82,5,0.0
+PTB-XL fold 10,AVB1,2198,79,20,1.0
+PTB-XL fold 10,IVCD,2198,79,371,2.0
+PTB-XL fold 10,LQRSV,2198,18,0,0.0
+PTB-XL fold 10,Q-wave,2198,55,490,0.0

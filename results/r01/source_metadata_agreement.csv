@@ -1,0 +1,9 @@
+field,records,agree,agree_after_random_row_shuffle
+sex,10247,10247,5157.0
+age (source ages of 90 or more compared as 89),10247,10247,184.0
+rhythm label SB,10247,10247,5509.0
+rhythm label AF,10247,10247,7299.0
+rhythm label ST,10247,10247,7631.0
+condition label AVB1,10247,10247,9763.0
+condition label Q-wave (abnormal Q wave),10247,10247,9783.0
+"sex, age and three rhythm labels together",10247,10247,

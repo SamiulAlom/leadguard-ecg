@@ -1,0 +1,6 @@
+annotation,records,records_with_named_leads,records_read_only_in_part,fold10_records,annotated_leads
+baseline_drift,1598,1581,2,236,4605
+static_noise,3260,3056,2,316,19402
+burst_noise,613,608,0,40,3166
+electrodes_problems,30,23,6,3,28
+any,5010,4800,10,528,26048

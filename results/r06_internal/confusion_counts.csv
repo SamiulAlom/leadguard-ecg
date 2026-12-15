@@ -1,0 +1,57 @@
+cohort,model,target,tp,fp,fn,tn
+chapman,attention,SB,553.8,54.9,28.2,896.1
+chapman,attention,AF,229.3,59.3,35.7,1208.7
+chapman,attention,ST,205.8,24.1,32.2,1270.9
+chapman,attention,AVB1,13.4,24.8,22.6,1472.2
+chapman,attention,IVCD,9.1,38.4,26.9,1458.6
+chapman,attention,LQRSV,16.2,21.5,20.8,1474.5
+chapman,attention,Q-wave,12.0,31.7,22.0,1467.3
+chapman,gate,SB,560.3,54.5,21.7,896.5
+chapman,gate,AF,232.8,68.7,32.2,1199.3
+chapman,gate,ST,208.7,25.0,29.3,1270.0
+chapman,gate,AVB1,12.8,37.3,23.2,1459.7
+chapman,gate,IVCD,6.7,28.8,29.3,1468.2
+chapman,gate,LQRSV,17.8,26.2,19.2,1469.8
+chapman,gate,Q-wave,16.1,44.5,17.9,1454.5
+chapman,gate_aux,SB,555.3,52.9,26.7,898.1
+chapman,gate_aux,AF,232.6,54.4,32.4,1213.6
+chapman,gate_aux,ST,203.7,23.6,34.3,1271.4
+chapman,gate_aux,AVB1,11.3,16.1,24.7,1480.9
+chapman,gate_aux,IVCD,6.8,31.7,29.2,1465.3
+chapman,gate_aux,LQRSV,16.7,25.6,20.3,1470.4
+chapman,gate_aux,Q-wave,8.5,19.1,25.5,1479.9
+chapman,residual network,SB,571.4,9.6,10.6,941.4
+chapman,residual network,AF,252.0,49.8,13.0,1218.2
+chapman,residual network,ST,222.4,14.4,15.6,1280.6
+chapman,residual network,AVB1,19.8,8.4,16.2,1488.6
+chapman,residual network,IVCD,13.2,64.2,22.8,1432.8
+chapman,residual network,LQRSV,11.6,12.6,25.4,1483.4
+chapman,residual network,Q-wave,16.8,58.0,17.2,1441.0
+ptb10,attention,SB,60.3,518.0,3.7,1616.0
+ptb10,attention,AF,120.5,116.5,31.5,1929.5
+ptb10,attention,ST,62.8,81.6,19.2,2034.4
+ptb10,attention,AVB1,14.2,33.1,64.8,2085.9
+ptb10,attention,IVCD,8.8,81.0,70.2,2038.0
+ptb10,attention,LQRSV,6.5,111.2,11.5,2068.8
+ptb10,attention,Q-wave,9.4,134.4,45.6,2008.6
+ptb10,gate,SB,61.3,587.5,2.7,1546.5
+ptb10,gate,AF,118.0,103.7,34.0,1942.3
+ptb10,gate,ST,65.8,78.9,16.2,2037.1
+ptb10,gate,AVB1,14.8,51.5,64.2,2067.5
+ptb10,gate,IVCD,9.0,75.4,70.0,2043.6
+ptb10,gate,LQRSV,7.9,130.1,10.1,2049.9
+ptb10,gate,Q-wave,14.0,219.6,41.0,1923.4
+ptb10,gate_aux,SB,61.6,542.0,2.4,1592.0
+ptb10,gate_aux,AF,125.6,135.6,26.4,1910.4
+ptb10,gate_aux,ST,60.1,63.1,21.9,2052.9
+ptb10,gate_aux,AVB1,8.2,22.5,70.8,2096.5
+ptb10,gate_aux,IVCD,7.7,72.7,71.3,2046.3
+ptb10,gate_aux,LQRSV,5.6,130.1,12.4,2049.9
+ptb10,gate_aux,Q-wave,8.0,89.0,47.0,2054.0
+ptb10,residual network,SB,61.8,344.8,2.2,1789.2
+ptb10,residual network,AF,130.4,75.6,21.6,1970.4
+ptb10,residual network,ST,77.0,37.0,5.0,2079.0
+ptb10,residual network,AVB1,30.8,49.4,48.2,2069.6
+ptb10,residual network,IVCD,8.4,101.4,70.6,2017.6
+ptb10,residual network,LQRSV,4.4,47.0,13.6,2133.0
+ptb10,residual network,Q-wave,19.2,270.6,35.8,1872.4

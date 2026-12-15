@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+# raw signals, derived arrays and checkpoints are not stored in git
+data/
+lgdata/
+lgpred/
+lggeorgia/
+lgckpt/
+lgckpt_smoke/
+*.npy
+*.npz
+*.pt
+*.zip
+*.z[0-9][0-9]
+checkpoints_raw/

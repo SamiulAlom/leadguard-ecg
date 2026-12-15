@@ -1,0 +1,8 @@
+target,source_acronym,positives_with_acronym,negatives_with_acronym
+IVCD,IVB,103,0
+IVCD,IDC,133,0
+LQRSV,LVQRSAL,3,0
+LQRSV,LVQRSCL,143,0
+LQRSV,LVQRSLL,110,0
+Q-wave,AQW,235,0
+AVB1,1AVB,247,0

@@ -1,0 +1,12 @@
+property,value,headers
+ADC resolution,16,10344
+ADC zero,0,10344
+accepted by the corrected checks of notebook 05,True,10344
+fields per signal line,9,10344
+"gain, baseline and unit",1000.0(0)/mV,10344
+lead names,I II III aVR aVL aVF V1 V2 V3 V4 V5 V6,10344
+number of leads,12,10344
+samples,5000,10292
+samples,2500,52
+sampling rate,500,10344
+signal format,16x1+24,10344

@@ -1,0 +1,95 @@
+source,record,largest_difference
+PTB-XL 100 Hz,20738_lr,0.0
+PTB-XL 100 Hz,18302_lr,0.0
+PTB-XL 100 Hz,00772_lr,0.0
+PTB-XL 100 Hz,20702_lr,0.0
+PTB-XL 100 Hz,03154_lr,0.0
+PTB-XL 100 Hz,11757_lr,0.0
+PTB-XL 100 Hz,11172_lr,0.0
+PTB-XL 100 Hz,06813_lr,0.0
+PTB-XL 100 Hz,09246_lr,0.0
+PTB-XL 100 Hz,10330_lr,0.0
+PTB-XL 100 Hz,18071_lr,0.0
+PTB-XL 100 Hz,05619_lr,0.0
+PTB-XL 100 Hz,14066_lr,0.0
+PTB-XL 100 Hz,05972_lr,0.0
+PTB-XL 100 Hz,08940_lr,0.0
+PTB-XL 100 Hz,18904_lr,0.0
+PTB-XL 100 Hz,00613_lr,0.0
+PTB-XL 100 Hz,12008_lr,0.0
+PTB-XL 100 Hz,17859_lr,0.0
+PTB-XL 100 Hz,16461_lr,0.0
+PTB-XL 100 Hz,17962_lr,0.0
+PTB-XL 100 Hz,16483_lr,0.0
+PTB-XL 100 Hz,01881_lr,0.0
+PTB-XL 100 Hz,18970_lr,0.0
+PTB-XL 100 Hz,05448_lr,0.0
+PTB-XL 500 Hz,06706_hr,0.0
+PTB-XL 500 Hz,14630_hr,0.0
+PTB-XL 500 Hz,20149_hr,0.0
+PTB-XL 500 Hz,05945_hr,0.0
+PTB-XL 500 Hz,04922_hr,0.0
+PTB-XL 500 Hz,08224_hr,0.0
+PTB-XL 500 Hz,19169_hr,0.0
+PTB-XL 500 Hz,10594_hr,0.0
+PTB-XL 500 Hz,19250_hr,0.0
+PTB-XL 500 Hz,08180_hr,0.0
+PTB-XL 500 Hz,00601_hr,0.0
+PTB-XL 500 Hz,02062_hr,0.0
+PTB-XL 500 Hz,15875_hr,0.0
+PTB-XL 500 Hz,15912_hr,0.0
+PTB-XL 500 Hz,05298_hr,0.0
+PTB-XL 500 Hz,12338_hr,0.0
+PTB-XL 500 Hz,05302_hr,0.0
+PTB-XL 500 Hz,08133_hr,0.0
+PTB-XL 500 Hz,02792_hr,0.0
+PTB-XL 500 Hz,01627_hr,0.0
+PTB-XL 500 Hz,14667_hr,0.0
+PTB-XL 500 Hz,20406_hr,0.0
+PTB-XL 500 Hz,12192_hr,0.0
+PTB-XL 500 Hz,10177_hr,0.0
+PTB-XL 500 Hz,08784_hr,0.0
+Chapman 500 Hz,JS03755,0.0
+Chapman 500 Hz,JS05308,0.0
+Chapman 500 Hz,JS05835,0.0
+Chapman 500 Hz,JS08020,0.0
+Chapman 500 Hz,JS00740,0.0
+Chapman 500 Hz,JS08523,0.0
+Chapman 500 Hz,JS07440,0.0
+Chapman 500 Hz,JS07672,0.0
+Chapman 500 Hz,JS10358,0.0
+Chapman 500 Hz,JS00877,0.0
+Chapman 500 Hz,JS03829,0.0
+Chapman 500 Hz,JS02523,0.0
+Chapman 500 Hz,JS08068,0.0
+Chapman 500 Hz,JS07268,0.0
+Chapman 500 Hz,JS05991,0.0
+Chapman 500 Hz,JS10360,0.0
+Chapman 500 Hz,JS06806,0.0
+Chapman 500 Hz,JS07904,0.0
+Chapman 500 Hz,JS01626,0.0
+Chapman 500 Hz,JS04642,0.0
+Chapman 500 Hz,JS07834,0.0
+Chapman 500 Hz,JS07102,0.0
+Chapman 500 Hz,JS01057,0.0
+Chapman 500 Hz,JS02012,0.0
+Chapman 500 Hz,JS04524,0.0
+"Noise stress test, stored samples",bw,0.0
+"Noise stress test, resampled",bw_100,0.0
+"Noise stress test, resampled",bw_500,0.0
+"Noise stress test, stored samples",em,0.0
+"Noise stress test, resampled",em_100,0.0
+"Noise stress test, resampled",em_500,0.0
+"Noise stress test, stored samples",ma,0.0
+"Noise stress test, resampled",ma_100,0.0
+"Noise stress test, resampled",ma_500,0.0
+Challenge 2011,2036732,0.0
+Challenge 2011,2897997,0.0
+Challenge 2011,2218118,0.0
+Challenge 2011,2382091,0.0
+Challenge 2011,2189496,0.0
+Challenge 2011,2794498,0.0
+Challenge 2011,1883194,0.0
+Challenge 2011,1951446,0.0
+Challenge 2011,1041530,0.0
+Challenge 2011,2845888,0.0

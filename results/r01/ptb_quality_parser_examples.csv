@@ -1,0 +1,559 @@
+annotation,text,records,leads,fully_understood
+baseline_drift," , V6",221,V6,True
+baseline_drift," , V1",94,V1,True
+baseline_drift," , II-AVF",60,II III AVR AVL AVF,True
+baseline_drift," , V3",59,V3,True
+baseline_drift," , V2",58,V2,True
+baseline_drift," , V5,V6",57,V5 V6,True
+baseline_drift," , alles",55,I II III AVR AVL AVF V1 V2 V3 V4 V5 V6,True
+baseline_drift," , I-AVF",47,I II III AVR AVL AVF,True
+baseline_drift," , V5",46,V5,True
+baseline_drift," , v6",44,V6,True
+baseline_drift," , V4",35,V4,True
+baseline_drift," , II,III,AVF",23,II III AVF,True
+baseline_drift," , I-AVR",22,I II III AVR,True
+baseline_drift," , I,III,AVL",22,I III AVL,True
+baseline_drift," , III,AVF",22,III AVF,True
+baseline_drift," , v1",21,V1,True
+baseline_drift,"v6,  ",20,V6,True
+baseline_drift," , III,AVL",19,III AVL,True
+baseline_drift," , v3",16,V3,True
+baseline_drift," , I-V1",16,I II III AVR AVL AVF V1,True
+baseline_drift," , II-V6",16,II III AVR AVL AVF V1 V2 V3 V4 V5 V6,True
+baseline_drift," , V4-V6",15,V4 V5 V6,True
+baseline_drift," , v4",14,V4,True
+baseline_drift,"v1,  ",14,V1,True
+baseline_drift,"v3,  ",13,V3,True
+baseline_drift," , III",13,III,True
+baseline_drift," , II,III",11,II III,True
+baseline_drift," , v2",10,V2,True
+baseline_drift,"v2,  ",10,V2,True
+baseline_drift," , I-AVL",10,I II III AVR AVL,True
+baseline_drift," , v1-6",10,V1 V2 V3 V4 V5 V6,True
+baseline_drift,"alles,  ",9,I II III AVR AVL AVF V1 V2 V3 V4 V5 V6,True
+baseline_drift," , V1,V2",9,V1 V2,True
+baseline_drift," , V2,V3",9,V2 V3,True
+baseline_drift," , V1-V6",8,V1 V2 V3 V4 V5 V6,True
+baseline_drift," , V1,V6",7,V1 V6,True
+baseline_drift," , v5",7,V5,True
+baseline_drift,"v5-6,  ",7,V5 V6,True
+baseline_drift," , V2-V6",7,V2 V3 V4 V5 V6,True
+baseline_drift," , V3,V6",6,V3 V6,True
+baseline_drift," , II-V1",6,II III AVR AVL AVF V1,True
+baseline_drift," , II-AVL",6,II III AVR AVL,True
+baseline_drift,"v5,  ",5,V5,True
+baseline_drift," , V3,V4",5,V3 V4,True
+baseline_drift," , v5-6",5,V5 V6,True
+baseline_drift," , drift",5,,True
+baseline_drift," , II-AVL,AVF",5,II III AVR AVL AVF,True
+baseline_drift," , V3-V6",5,V3 V4 V5 V6,True
+baseline_drift," , I,II,AVR",5,I II AVR,True
+baseline_drift," , V1,V5,V6",4,V1 V5 V6,True
+baseline_drift," , AVR",4,AVR,True
+baseline_drift," , II,AVF",4,II AVF,True
+baseline_drift," , II-V2",4,II III AVR AVL AVF V1 V2,True
+baseline_drift," , V5,6",4,V5 V6,True
+baseline_drift," , V4,V6",4,V4 V6,True
+baseline_drift," , V4,V5",4,V4 V5,True
+baseline_drift," , V1-V3",4,V1 V2 V3,True
+baseline_drift," , v4-6",4,V4 V5 V6,True
+baseline_drift," , I-V2",4,I II III AVR AVL AVF V1 V2,True
+baseline_drift," , III,AVL,AVF",4,III AVL AVF,True
+baseline_drift," , v4-v6",3,V4 V5 V6,True
+baseline_drift," , AVF",3,AVF,True
+baseline_drift," , I,AVL,V3",3,I AVL V3,True
+baseline_drift," , v1,6",3,V1 V6,True
+baseline_drift," , III,V2",3,III V2,True
+baseline_drift," , I,AVL",3,I AVL,True
+baseline_drift," , III,V3",3,III V3,True
+baseline_drift,"v1-6,  ",3,V1 V2 V3 V4 V5 V6,True
+baseline_drift," , v2, v6",3,V2 V6,True
+baseline_drift," , I-AVF,V6",3,I II III AVR AVL AVF V6,True
+baseline_drift," , III,V5,V6",3,III V5 V6,True
+baseline_drift," , I-AVF,V5,V6",3,I II III AVR AVL AVF V5 V6,True
+baseline_drift," , I,III",3,I III,True
+baseline_drift," , I",3,I,True
+baseline_drift," , II-Avf",3,II III AVR AVL AVF,True
+baseline_drift," , II-AVF,V6",3,II III AVR AVL AVF V6,True
+baseline_drift,"v4,  ",3,V4,True
+baseline_drift," , stark",3,,True
+baseline_drift," , I-AVL,AVF",3,I II III AVR AVL AVF,True
+baseline_drift,"v4-6,  ",3,V4 V5 V6,True
+baseline_drift," , III,V4",3,III V4,True
+baseline_drift," , AVL",3,AVL,True
+baseline_drift," , v5, v6",2,V5 V6,True
+baseline_drift,"v2,3,  ",2,V2 V3,True
+baseline_drift," , v1,2",2,V1 V2,True
+baseline_drift," , III,V6",2,III V6,True
+baseline_drift," , I-V6",2,I II III AVR AVL AVF V1 V2 V3 V4 V5 V6,True
+baseline_drift," , V2,3",2,V2 V3,True
+baseline_drift," , I,II,AVR,AVF",2,I II AVR AVF,True
+baseline_drift,"v1,6,  ",2,V1 V6,True
+baseline_drift," , I,III-V1",2,I III AVR AVL AVF V1,True
+baseline_drift," , I,II,AVL-AVF",2,I II AVL AVF,True
+baseline_drift," , V1 stark",2,V1,True
+baseline_drift,"V2,  ",2,V2,True
+baseline_drift," , I,III,AVL,V5,V6",2,I III AVL V5 V6,True
+baseline_drift," , III,V1",2,III V1,True
+baseline_drift," , III,AVF,V4",2,III AVF V4,True
+baseline_drift," , I,AVR",2,I AVR,True
+baseline_drift,"v4,5,  ",2,V4 V5,True
+baseline_drift,"V4-V6,  ",2,V4 V5 V6,True
+baseline_drift," , III,AVF,V1",2,III AVF V1,True
+baseline_drift,"V4,  ",2,V4,True
+baseline_drift," , III,V3-V6",2,III V3 V4 V5 V6,True
+baseline_drift," , III-AVF",2,III AVR AVL AVF,True
+baseline_drift," , I - AVF",2,I II III AVR AVL AVF,True
+baseline_drift," , V2,V4",2,V2 V4,True
+baseline_drift," , III,AVL,V6",2,III AVL V6,True
+baseline_drift," , I,III-AVR",2,I III AVR,True
+baseline_drift," , I,III,AVL,V5",2,I III AVL V5,True
+baseline_drift," , AVR,AVF",2,AVR AVF,True
+baseline_drift," , V1,4",2,V1 V4,True
+baseline_drift," , II-V3",2,II III AVR AVL AVF V1 V2 V3,True
+baseline_drift," , V3,V5",2,V3 V5,True
+baseline_drift," , v1-v6",2,V1 V2 V3 V4 V5 V6,True
+baseline_drift,"V5,  ",2,V5,True
+baseline_drift," , II,III,V5,V6",2,II III V5 V6,True
+baseline_drift," , II-AVL,V6",2,II III AVR AVL V6,True
+baseline_drift," , I,III,AVF",2,I III AVF,True
+baseline_drift," , I,II",2,I II,True
+baseline_drift," , V2-V4",2,V2 V3 V4,True
+baseline_drift," , V2,V5",2,V2 V5,True
+baseline_drift,"I-AVF,  ",2,I II III AVR AVL AVF,True
+baseline_drift," , V4 stark",2,V4,True
+baseline_drift," , II-AVR",2,II III AVR,True
+baseline_drift," , I,III-AVF",2,I III AVR AVL AVF,True
+baseline_drift," , v2,4",2,V2 V4,True
+baseline_drift," , AVL,V2,V5,V6",1,AVL V2 V5 V6,True
+baseline_drift," , I-AVL,V4,V5",1,I II III AVR AVL V4 V5,True
+baseline_drift,"v2,6,  ",1,V2 V6,True
+baseline_drift," , II-V4",1,II III AVR AVL AVF V1 V2 V3 V4,True
+baseline_drift,"v1-2,  ",1,V1 V2,True
+baseline_drift," , v2,3",1,V2 V3,True
+baseline_drift," , i-avr",1,I II III AVR,True
+baseline_drift,"v3,6,  ",1,V3 V6,True
+baseline_drift," , I,II,AVR,V1",1,I II AVR V1,True
+baseline_drift," , v3, 5",1,V3 V5,True
+baseline_drift," , v3, v6",1,V3 V6,True
+baseline_drift," , II,III,AVL,AVF",1,II III AVL AVF,True
+baseline_drift," , V5;V6",1,V5 V6,True
+baseline_drift," , V1,3,4,6",1,V1 V3 V4 V6,True
+baseline_drift," , 2",1,,False
+baseline_drift," , V3 stark",1,V3,True
+baseline_drift,"alle, alle",1,I II III AVR AVL AVF V1 V2 V3 V4 V5 V6,True
+baseline_drift," , I,II,V3",1,I II V3,True
+baseline_drift," , I,II,V2,V3",1,I II V2 V3,True
+baseline_drift,"v4, v5,  ",1,V4 V5,True
+baseline_drift,"stufen v5,  ",1,V5,True
+baseline_drift," , I,III,AVL,AVF",1,I III AVL AVF,True
+baseline_drift,"V3, V1",1,V1 V3,True
+baseline_drift," , v4, v6",1,V4 V6,True
+baseline_drift," , V1,2",1,V1 V2,True
+baseline_drift," , II,AVF,V3-V6",1,II AVF V3 V4 V5 V6,True
+baseline_drift,"I-III,V1-V3,  ",1,I II III V1 V2 V3,True
+baseline_drift," , III,V4,V5",1,III V4 V5,True
+baseline_drift," , alle",1,I II III AVR AVL AVF V1 V2 V3 V4 V5 V6,True
+baseline_drift,"v3, v1-6",1,V1 V2 V3 V4 V5 V6,True
+baseline_drift," , AVR,V1",1,AVR V1,True
+baseline_drift," , II,V3",1,II V3,True
+baseline_drift," , AVL,AVR",1,AVR AVL,True
+baseline_drift," , III,AVL,V5",1,III AVL V5,True
+baseline_drift," , V1-V4",1,V1 V2 V3 V4,True
+baseline_drift," , V7",1,,False
+baseline_drift," , 1",1,,False
+baseline_drift," , III,AVF,V1-V6",1,III AVF V1 V2 V3 V4 V5 V6,True
+baseline_drift," , V2,V6",1,V2 V6,True
+baseline_drift," , I,III,AVL,V3,V6",1,I III AVL V3 V6,True
+baseline_drift," , V1,2,3,4,5,6",1,V1 V2 V3 V4 V5 V6,True
+baseline_drift," , II ",1,II,True
+baseline_drift," , I,II,AVR,V6",1,I II AVR V6,True
+baseline_drift," , V2,3,4",1,V2 V3 V4,True
+baseline_drift," , I,III,AVL,V3",1,I III AVL V3,True
+baseline_drift," , I,II,AVR,V2-V6",1,I II AVR V2 V3 V4 V5 V6,True
+baseline_drift," , V2-V5",1,V2 V3 V4 V5,True
+baseline_drift," , II-AVF,V5",1,II III AVR AVL AVF V5,True
+baseline_drift," , V1V6",1,,False
+baseline_drift," , V1 ",1,V1,True
+baseline_drift," , II,III,AVF-V6",1,II III AVF V1 V2 V3 V4 V5 V6,True
+baseline_drift,"II-V6,  ",1,II III AVR AVL AVF V1 V2 V3 V4 V5 V6,True
+baseline_drift," , V1,V4-V6",1,V1 V4 V5 V6,True
+baseline_drift,"V1-V5,  ",1,V1 V2 V3 V4 V5,True
+baseline_drift," , V1,6",1,V1 V6,True
+baseline_drift," , V1,3,5",1,V1 V3 V5,True
+baseline_drift," , V5 stark!",1,V5,True
+baseline_drift," , AVL-V4",1,AVL AVF V1 V2 V3 V4,True
+baseline_drift," , III,AVR,AVF",1,III AVR AVF,True
+baseline_drift," , AVR,AVF,V3",1,AVR AVF V3,True
+baseline_drift," , I-V3",1,I II III AVR AVL AVF V1 V2 V3,True
+baseline_drift," , II,III,AVR,AVF",1,II III AVR AVF,True
+baseline_drift," , III,V3,V6",1,III V3 V6,True
+baseline_drift,"v6, v6",1,V6,True
+baseline_drift,"v5, v6,  ",1,V5 V6,True
+baseline_drift,"napf,  ",1,,False
+baseline_drift,"stufe v3,  ",1,V3,True
+baseline_drift," , II-AVF,V4-V6",1,II III AVR AVL AVF V4 V5 V6,True
+baseline_drift," , I-V1,V6",1,I II III AVR AVL AVF V1 V6,True
+baseline_drift," , II,III.AVF,V3",1,II III AVF V3,True
+baseline_drift,"alle, v3",1,I II III AVR AVL AVF V1 V2 V3 V4 V5 V6,True
+baseline_drift,"I,III,V3,V4,  ",1,I III V3 V4,True
+baseline_drift,"V3-V5,  ",1,V3 V4 V5,True
+baseline_drift," , V3-V4",1,V3 V4,True
+baseline_drift,"v3, avf,  ",1,AVF V3,True
+baseline_drift," , III,AVF,V5,V6",1,III AVF V5 V6,True
+baseline_drift," , I - AVL",1,I II III AVR AVL,True
+baseline_drift," , I,II,V1,V5,V6",1,I II V1 V5 V6,True
+baseline_drift," , I - AVF,V3",1,I II III AVR AVL AVF V3,True
+baseline_drift," , v2-5",1,V2 V3 V4 V5,True
+baseline_drift," , V1,V4",1,V1 V4,True
+baseline_drift,"alle, I,II",1,I II III AVR AVL AVF V1 V2 V3 V4 V5 V6,True
+baseline_drift,"I,V1,  ",1,I V1,True
+baseline_drift," , AVL,V2",1,AVL V2,True
+baseline_drift,"V6, V6",1,V6,True
+baseline_drift," , III,V5",1,III V5,True
+baseline_drift," , AVL,V5",1,AVL V5,True
+baseline_drift," , V 4",1,V4,True
+baseline_drift,"v1-6, v1-6",1,V1 V2 V3 V4 V5 V6,True
+baseline_drift," , II,III,AVF,V6",1,II III AVF V6,True
+baseline_drift," , II, III",1,II III,True
+baseline_drift,"alles, alles",1,I II III AVR AVL AVF V1 V2 V3 V4 V5 V6,True
+baseline_drift," , Drift",1,,True
+baseline_drift,"II,avl,avr,  ",1,II AVR AVL,True
+baseline_drift," , AVR,V4",1,AVR V4,True
+baseline_drift," , I-AVF,V4-V6",1,I II III AVR AVL AVF V4 V5 V6,True
+baseline_drift," , II,III,AVF,V4",1,II III AVF V4,True
+baseline_drift," , V1,V2,V3",1,V1 V2 V3,True
+baseline_drift," , III,V1-V3",1,III V1 V2 V3,True
+baseline_drift," , V2,5",1,V2 V5,True
+baseline_drift,"I, III, avf,  ",1,I III AVF,True
+baseline_drift," , V1-6",1,V1 V2 V3 V4 V5 V6,True
+baseline_drift," , I,II,III,AVL,AVR,AVF",1,I II III AVR AVL AVF,True
+baseline_drift," , V3-V5",1,V3 V4 V5,True
+baseline_drift," , V2,V5,V6",1,V2 V5 V6,True
+baseline_drift," , I,II,AVF",1,I II AVF,True
+baseline_drift," , I-AVR,V&",1,I II III AVR,False
+baseline_drift," , I,III,V1-V6",1,I III V1 V2 V3 V4 V5 V6,True
+baseline_drift,"v3-4,  ",1,V3 V4,True
+baseline_drift,"I-III,  ",1,I II III,True
+baseline_drift," , v1-v4",1,V1 V2 V3 V4,True
+baseline_drift,"v4-6, v4-6",1,V4 V5 V6,True
+baseline_drift," , v3-v6",1,V3 V4 V5 V6,True
+baseline_drift," , v1-v3",1,V1 V2 V3,True
+baseline_drift,"v1,2,  ",1,V1 V2,True
+baseline_drift,"V,V3,  ",1,V3,False
+baseline_drift," , i-iii, avl",1,I II III AVL,True
+baseline_drift," , II,III, V3 - V5",1,II III V3 V4 V5,True
+baseline_drift," , I-V5",1,I II III AVR AVL AVF V1 V2 V3 V4 V5,True
+baseline_drift,"II,III,AVF,V4,V5,V6,  ",1,II III AVF V4 V5 V6,True
+baseline_drift," , I-AVR,V1,V3-V6",1,I II III AVR V1 V3 V4 V5 V6,True
+baseline_drift," , v1, 4",1,V1 V4,True
+baseline_drift,"V2 - V4,  ",1,V2 V3 V4,True
+baseline_drift," , v1-2, i-ii",1,I II V1 V2,True
+baseline_drift,"II,III,AVF,V1-V3, V6",1,II III AVF V1 V2 V3 V6,True
+baseline_drift," , v3,4,6",1,V3 V4 V6,True
+baseline_drift," , v3-4",1,V3 V4,True
+baseline_drift," , III,AVL,V4",1,III AVL V4,True
+baseline_drift," , v5,6",1,V5 V6,True
+baseline_drift,"I,V1,V2,V4-V6,  ",1,I V1 V2 V4 V5 V6,True
+baseline_drift,"v2-3,  ",1,V2 V3,True
+baseline_drift," , I,II,AVF,V6",1,I II AVF V6,True
+baseline_drift,"V1-V3, V6",1,V1 V2 V3 V6,True
+baseline_drift,"V4,5,  ",1,V4 V5,True
+baseline_drift," , III,AVL,V5,V6",1,III AVL V5 V6,True
+baseline_drift,"V5, II-AVF,V5",1,II III AVR AVL AVF V5,True
+baseline_drift," , I-AVR,V2",1,I II III AVR V2,True
+baseline_drift,"I,III,AVL,V3,V4,  ",1,I III AVL V3 V4,True
+baseline_drift," , II,III-AVF,V3",1,II III AVR AVL AVF V3,True
+baseline_drift,"v1, 3,  ",1,V1 V3,True
+baseline_drift," , V1,4,5,6",1,V1 V4 V5 V6,True
+baseline_drift,"I-AVR,V4,  ",1,I II III AVR V4,True
+baseline_drift,"AVL,AVF,  ",1,AVL AVF,True
+baseline_drift," , I,II,AVL",1,I II AVL,True
+baseline_drift,"V1,V2,V4,  ",1,V1 V2 V4,True
+baseline_drift," , V4 - V6",1,V4 V5 V6,True
+baseline_drift," , III,AVL,V1,V2,V4",1,III AVL V1 V2 V4,True
+baseline_drift," , I-III,AVF",1,I II III AVF,True
+baseline_drift," , v5-v6",1,V5 V6,True
+baseline_drift," , v1, v3",1,V1 V3,True
+baseline_drift,"V3,V4,  ",1,V3 V4,True
+baseline_drift," , I,II,AVL-V2",1,I II AVL AVF V1 V2,True
+baseline_drift," , I-AVR,V3",1,I II III AVR V3,True
+baseline_drift," , I-AVR,V5",1,I II III AVR V5,True
+baseline_drift,"III-AVL,V2-V5,  ",1,III AVR AVL V2 V3 V4 V5,True
+baseline_drift,"I,II,  ",1,I II,True
+baseline_drift," , I-AVL,V6",1,I II III AVR AVL V6,True
+baseline_drift,"AVL,  ",1,AVL,True
+baseline_drift," , III,AVF,V2,V4-V6",1,III AVF V2 V4 V5 V6,True
+baseline_drift," , III,AVL,V3",1,III AVL V3,True
+baseline_drift," , I,II,III",1,I II III,True
+baseline_drift,"V1,II,  ",1,II V1,True
+baseline_drift," , II, V1 - V6",1,II V1 V2 V3 V4 V5 V6,True
+baseline_drift," , V3,5,6",1,V3 V5 V6,True
+baseline_drift,"alle Abl.,  ",1,I II III AVR AVL AVF V1 V2 V3 V4 V5 V6,True
+baseline_drift,"II,III,  ",1,II III,True
+baseline_drift," , II-AVF,V5,V6",1,II III AVR AVL AVF V5 V6,True
+baseline_drift," , I,II,AVL-AVF,V5,V6",1,I II AVL AVF V5 V6,True
+baseline_drift,"v4, v4",1,V4,True
+baseline_drift," , V1,V2;V6",1,V1 V2 V6,True
+baseline_drift," , III-V2",1,III AVR AVL AVF V1 V2,True
+baseline_drift," , I-AVF,V3",1,I II III AVR AVL AVF V3,True
+baseline_drift," , III,AVL,V1-V4",1,III AVL V1 V2 V3 V4,True
+baseline_drift," , v1,3",1,V1 V3,True
+baseline_drift," , starke drift",1,,True
+baseline_drift,"I,V1-V4,  ",1,I V1 V2 V3 V4,True
+baseline_drift,"V3,  ",1,V3,True
+baseline_drift,"AVF,  ",1,AVF,True
+baseline_drift,"V1-V3,  ",1,V1 V2 V3,True
+baseline_drift," , V5 ",1,V5,True
+baseline_drift,"v1, v2,  ",1,V1 V2,True
+baseline_drift," , v1, v4",1,V1 V4,True
+baseline_drift," , III,AVL,V1",1,III AVL V1,True
+baseline_drift," , I,II,AVL,AVR;V5,V6",1,I II AVR AVL V5 V6,True
+baseline_drift,"V1,V2,  ",1,V1 V2,True
+baseline_drift," , v2-3",1,V2 V3,True
+baseline_drift," , III-AVL",1,III AVR AVL,True
+baseline_drift," , V4,5,V6",1,V4 V5 V6,True
+baseline_drift," , V1,V3",1,V1 V3,True
+baseline_drift,"V2, V2",1,V2,True
+baseline_drift," , II,III,V6",1,II III V6,True
+static_noise," , I-AVR,  ",953,I II III AVR,True
+static_noise," , I-AVF,  ",919,I II III AVR AVL AVF,True
+static_noise," , alles,  ",522,I II III AVR AVL AVF V1 V2 V3 V4 V5 V6,True
+static_noise," , I-V1,  ",156,I II III AVR AVL AVF V1,True
+static_noise," , I-V2,  ",144,I II III AVR AVL AVF V1 V2,True
+static_noise," , I-AVL,  ",91,I II III AVR AVL,True
+static_noise," , mittel,  ",70,,True
+static_noise," , leicht,  ",42,,True
+static_noise," , stark,  ",25,,True
+static_noise," , I,II,  ",25,I II,True
+static_noise," , noisy recording,",21,,True
+static_noise," , alles, noisy recording,",17,I II III AVR AVL AVF V1 V2 V3 V4 V5 V6,True
+static_noise,"leicht,  ,  ",14,,True
+static_noise," , V1,  ",13,V1,True
+static_noise," , I,II,AVR,  ",12,I II AVR,True
+static_noise," , I,III,AVL,  ",12,I III AVL,True
+static_noise," , V2,  ",11,V2,True
+static_noise," , noise,  ",9,,True
+static_noise," , V6,  ",9,V6,True
+static_noise," , I,  ",8,I,True
+static_noise," , I - AVF,  ",8,I II III AVR AVL AVF,True
+static_noise," , I,AVL,  ",7,I AVL,True
+static_noise," , mittel, noisy recording,",6,,True
+static_noise," , I-III,  ",6,I II III,True
+static_noise," , I-V3,  ",5,I II III AVR AVL AVF V1 V2 V3,True
+static_noise," , I,II,AVL,AVR,  ",5,I II AVR AVL,True
+static_noise," , I - AVR,  ",5,I II III AVR,True
+static_noise," , I,II,AVL,  ",4,I II AVL,True
+static_noise," , V3,  ",4,V3,True
+static_noise," , V5,  ",4,V5,True
+static_noise," , V1,V2,  ",4,V1 V2,True
+static_noise," , stark, noisy recording,",4,,True
+static_noise," , I - V1,  ",4,I II III AVR AVL AVF V1,True
+static_noise," , I-AVR,V6,  ",4,I II III AVR V6,True
+static_noise," , I-AVR,V5,V6,  ",4,I II III AVR V5 V6,True
+static_noise,"mittel,  ,  ",3,,True
+static_noise," , I-Avr,  ",3,I II III AVR,True
+static_noise," , AVL,  ",3,AVL,True
+static_noise," , I,III-AVR,  ",3,I III AVR,True
+static_noise," , I-AVF,V6,  ",3,I II III AVR AVL AVF V6,True
+static_noise," , V4,  ",3,V4,True
+static_noise," , I -AVF,  ",2,I II III AVR AVL AVF,True
+static_noise," , I,AVL,V1,  ",2,I AVL V1,True
+static_noise," , I-V2,V5,V6,  ",2,I II III AVR AVL AVF V1 V2 V5 V6,True
+static_noise," , I-V2,V6,  ",2,I II III AVR AVL AVF V1 V2 V6,True
+static_noise," , I,II,AVL-AVF,  ",2,I II AVL AVF,True
+static_noise," , V2,V3,  ",2,V2 V3,True
+static_noise," , I,AVR,  ",2,I AVR,True
+static_noise," , I-AVF, noisy recording,",2,I II III AVR AVL AVF,True
+static_noise," , I,III,  ",2,I III,True
+static_noise,"leicht, leicht,  ",2,,True
+static_noise," , I-V1, noisy recording,",2,I II III AVR AVL AVF V1,True
+static_noise," , I,III,AVL,V1,  ",2,I III AVL V1,True
+static_noise," , v3,  ",1,V3,True
+static_noise," , I ,  ",1,I,True
+static_noise," , v2 mittel,  ",1,V2,True
+static_noise," , I,II,AVR,AVL.AVF,V1,  ",1,I II AVR AVL AVF V1,True
+static_noise,"I stark,  ,  ",1,I,True
+static_noise," , I,II,AVF,  ",1,I II AVF,True
+static_noise," , I,III,AVL-V2,  ",1,I III AVL AVF V1 V2,True
+static_noise,"alle,  ,  ",1,I II III AVR AVL AVF V1 V2 V3 V4 V5 V6,True
+static_noise," , AVL,V2,  ",1,AVL V2,True
+static_noise,"I,II,III.AVR,AVL,  ,  ",1,I II III AVR AVL,True
+static_noise," , I,AVL,V3,  ",1,I AVL V3,True
+static_noise," , I-V4,  ",1,I II III AVR AVL AVF V1 V2 V3 V4,True
+static_noise," , I,II,V5,  ",1,I II V5,True
+static_noise," , I,II,AVL,V2,  ",1,I II AVL V2,True
+static_noise," , I,II,AVL,V5;V6,  ",1,I II AVL V5 V6,True
+static_noise," , I-ALF,  ",1,,False
+static_noise," , I,III,V5,  ",1,I III V5,True
+static_noise," , V5,V6,  ",1,V5 V6,True
+static_noise," , I-AVL,V5,V6,  ",1,I II III AVR AVL V5 V6,True
+static_noise," , 2,  ",1,,False
+static_noise," , I,II,III,AVR,AVL,AVF,  ",1,I II III AVR AVL AVF,True
+static_noise,"I,III,AVF,AVL,V2,  ,  ",1,I III AVL AVF V2,True
+static_noise," , I,II-AVR,  ",1,I II III AVR,True
+static_noise," , noise, noisy recording,",1,,True
+static_noise," , I-V1,V5,V6,  ",1,I II III AVR AVL AVF V1 V5 V6,True
+static_noise," , I,III,AVL,V1-V6,  ",1,I III AVL V1 V2 V3 V4 V5 V6,True
+static_noise," , I-v2,  ",1,I II III AVR AVL AVF V1 V2,True
+static_noise," , avl-iii, Stark,  ",1,III AVR AVL,True
+static_noise," , 3ES,  ",1,,False
+static_noise," , Stark, noisy recording,",1,,True
+static_noise," , mittel I,  ",1,I,True
+static_noise," , I-Avl,  ",1,I II III AVR AVL,True
+static_noise," , III-AVL,  ",1,III AVR AVL,True
+static_noise," , I --AVL,  ",1,,False
+static_noise," , I -V1,  ",1,I II III AVR AVL AVF V1,True
+static_noise," , I-AVF,V5,V6,  ",1,I II III AVR AVL AVF V5 V6,True
+static_noise," , I-V1,V5,  ",1,I II III AVR AVL AVF V1 V5,True
+static_noise," , I - V2,V5,V6,  ",1,I II III AVR AVL AVF V1 V2 V5 V6,True
+static_noise," , I,III,AVL,AVR,  ",1,I III AVR AVL,True
+static_noise," , I-Avf,  ",1,I II III AVR AVL AVF,True
+static_noise," , V1,V2,V&,  ",1,V1 V2,False
+static_noise," , I,II,AVR,V1,  ",1,I II AVR V1,True
+static_noise," , I,III-V2,  ",1,I III AVR AVL AVF V1 V2,True
+static_noise," , I,II,III,AVL,  ",1,I II III AVL,True
+static_noise,"V1,  ,  ",1,V1,True
+static_noise," , I - V2,  ",1,I II III AVR AVL AVF V1 V2,True
+static_noise," , Alles,  ",1,I II III AVR AVL AVF V1 V2 V3 V4 V5 V6,True
+static_noise," , I,III,AVL,AVF,V6,  ",1,I III AVL AVF V6,True
+static_noise," , I,AVL,V6,  ",1,I AVL V6,True
+static_noise," , I-AVF,V4-V6,  ",1,I II III AVR AVL AVF V4 V5 V6,True
+static_noise," , I,II,AVR,V6,  ",1,I II AVR V6,True
+static_noise," , II,III,AVF,  ",1,II III AVF,True
+static_noise," , I - AVF,V5,V6,  ",1,I II III AVR AVL AVF V5 V6,True
+static_noise," , I,V2,  ",1,I V2,True
+static_noise," , alle,  ",1,I II III AVR AVL AVF V1 V2 V3 V4 V5 V6,True
+static_noise," , I,III-AVF,  ",1,I III AVR AVL AVF,True
+static_noise," , II,AVL,  ",1,II AVL,True
+static_noise," , I,III-V6,  ",1,I III AVR AVL AVF V1 V2 V3 V4 V5 V6,True
+static_noise," , I-V!,V5,V6,  ",1,V5 V6,False
+static_noise," , I-AVR, noisy recording,",1,I II III AVR,True
+static_noise," , I -V2,  ",1,I II III AVR AVL AVF V1 V2,True
+static_noise," , I,II,AVL-V1,  ",1,I II AVL AVF V1,True
+static_noise," , I-V2, noisy recording,",1,I II III AVR AVL AVF V1 V2,True
+static_noise," , AVF,  ",1,AVF,True
+static_noise," , I-AVR,V5,  ",1,I II III AVR V5,True
+static_noise," , I,AVL,AVR,  ",1,I AVR AVL,True
+static_noise," , I,V4,  ",1,I V4,True
+static_noise," , I.II,  ",1,I II,True
+static_noise," , III,AVL,  ",1,III AVL,True
+static_noise," , I,II,AVL,AVF,  ",1,I II AVL AVF,True
+static_noise," , I-V1,V6,  ",1,I II III AVR AVL AVF V1 V6,True
+burst_noise,alles,140,I II III AVR AVL AVF V1 V2 V3 V4 V5 V6,True
+burst_noise,I-AVF,47,I II III AVR AVL AVF,True
+burst_noise,V1,46,V1,True
+burst_noise,"V1,V2",28,V1 V2,True
+burst_noise,I-AVR,24,I II III AVR,True
+burst_noise,V2,22,V2,True
+burst_noise,I-V1,21,I II III AVR AVL AVF V1,True
+burst_noise,I-V2,20,I II III AVR AVL AVF V1 V2,True
+burst_noise,v3,17,V3,True
+burst_noise,v6,15,V6,True
+burst_noise,V3,13,V3,True
+burst_noise,V5,13,V5,True
+burst_noise,V4,12,V4,True
+burst_noise,v5,11,V5,True
+burst_noise,v2,10,V2,True
+burst_noise,v4,8,V4,True
+burst_noise,v1,7,V1,True
+burst_noise,V6,7,V6,True
+burst_noise,II,6,II,True
+burst_noise,v5-6,5,V5 V6,True
+burst_noise,I-V3,5,I II III AVR AVL AVF V1 V2 V3,True
+burst_noise,v3-4,5,V3 V4,True
+burst_noise,v1-6,5,V1 V2 V3 V4 V5 V6,True
+burst_noise,V1-V3,4,V1 V2 V3,True
+burst_noise,"I,III,AVL",4,I III AVL,True
+burst_noise,alle,4,I II III AVR AVL AVF V1 V2 V3 V4 V5 V6,True
+burst_noise,"v5,6",4,V5 V6,True
+burst_noise,I,3,I,True
+burst_noise,V2-V6,3,V2 V3 V4 V5 V6,True
+burst_noise,"v2,3",3,V2 V3,True
+burst_noise,I-V5,3,I II III AVR AVL AVF V1 V2 V3 V4 V5,True
+burst_noise,V1-V6,3,V1 V2 V3 V4 V5 V6,True
+burst_noise,"I,AVL",3,I AVL,True
+burst_noise,"I,II",3,I II,True
+burst_noise,II-AVF,3,II III AVR AVL AVF,True
+burst_noise,v4-5,3,V4 V5,True
+burst_noise,AVL,3,AVL,True
+burst_noise,V3-V6,3,V3 V4 V5 V6,True
+burst_noise,"V1,V5",3,V1 V5,True
+burst_noise,"v4,6",2,V4 V6,True
+burst_noise,V1-V5,2,V1 V2 V3 V4 V5,True
+burst_noise,V1-V4,2,V1 V2 V3 V4,True
+burst_noise,"I,III-AVR",2,I III AVR,True
+burst_noise,II-V1,2,II III AVR AVL AVF V1,True
+burst_noise,"II,III,V1,V2",2,II III V1 V2,True
+burst_noise,I-ALF,2,,False
+burst_noise,"V5,V6",2,V5 V6,True
+burst_noise,"II,V2",2,II V2,True
+burst_noise,I-AVL,2,I II III AVR AVL,True
+burst_noise,v1-2,1,V1 V2,True
+burst_noise,"V2,3",1,V2 V3,True
+burst_noise,"III,AVL",1,III AVL,True
+burst_noise,"V1,V3",1,V1 V3,True
+burst_noise,V3-V5,1,V3 V4 V5,True
+burst_noise,"V5,6",1,V5 V6,True
+burst_noise,"I,II,AVL-V6",1,I II AVL AVF V1 V2 V3 V4 V5 V6,True
+burst_noise,"v3,6",1,V3 V6,True
+burst_noise,"I,III,AVL,AVF;V6",1,I III AVL AVF V6,True
+burst_noise,"II, III, avf",1,II III AVF,True
+burst_noise, ,1,,True
+burst_noise,III,1,III,True
+burst_noise,"V2,4",1,V2 V4,True
+burst_noise,"II,III,AVF,V3",1,II III AVF V3,True
+burst_noise,"AVL,AVR",1,AVR AVL,True
+burst_noise,"v3,4",1,V3 V4,True
+burst_noise,V4-V6,1,V4 V5 V6,True
+burst_noise,"V4,5,6",1,V4 V5 V6,True
+burst_noise,v3-5,1,V3 V4 V5,True
+burst_noise,"I,II,AVL,AVR",1,I II AVR AVL,True
+burst_noise,"V2,V3",1,V2 V3,True
+burst_noise,pace,1,,False
+burst_noise,"I,III,V5,V6",1,I III V5 V6,True
+burst_noise,"v1,2",1,V1 V2,True
+burst_noise,"II-V1,V5,V6",1,II III AVR AVL AVF V1 V5 V6,True
+burst_noise,v4-6,1,V4 V5 V6,True
+burst_noise,"II,V1,V2",1,II V1 V2,True
+burst_noise,"v4,5",1,V4 V5,True
+burst_noise,II-V2,1,II III AVR AVL AVF V1 V2,True
+burst_noise,"II,AVR-V3",1,II AVR AVL AVF V1 V2 V3,True
+burst_noise,"V2,V4",1,V2 V4,True
+burst_noise,"III,V1",1,III V1,True
+burst_noise,I-V4,1,I II III AVR AVL AVF V1 V2 V3 V4,True
+burst_noise,ja,1,,False
+burst_noise,I-Avf,1,I II III AVR AVL AVF,True
+burst_noise,"I,AVR,V1",1,I AVR V1,True
+burst_noise,"v4, v5",1,V4 V5,True
+burst_noise,"V4,V5",1,V4 V5,True
+burst_noise,"I,II,AVR,V2",1,I II AVR V2,True
+burst_noise,"v5, v6",1,V5 V6,True
+burst_noise,"I,II,AVL-AVR",1,I II AVR AVL,True
+burst_noise,alle Abl.,1,I II III AVR AVL AVF V1 V2 V3 V4 V5 V6,True
+burst_noise,"V1,V6",1,V1 V6,True
+burst_noise,"I,II,III",1,I II III,True
+burst_noise,"I,II,V1",1,I II V1,True
+burst_noise,"I,II,AVL-V2",1,I II AVL AVF V1 V2,True
+burst_noise,"I,III-AVF,V2",1,I III AVR AVL AVF V2,True
+burst_noise,"V1,V2,V5",1,V1 V2 V5,True
+burst_noise,v2-3,1,V2 V3,True
+burst_noise,"I,III-AVL",1,I III AVR AVL,True
+burst_noise,"I,II,AVR",1,I II AVR,True
+burst_noise,II-AVL,1,II III AVR AVL,True
+burst_noise,"V1,V4",1,V1 V4,True
+burst_noise,"II-AVL,V1,V2",1,II III AVR AVL V1 V2,True
+electrodes_problems,V6,8,V6,True
+electrodes_problems,V4,5,V4,True
+electrodes_problems,V1,4,V1,True
+electrodes_problems,V1???,2,V1,False
+electrodes_problems,V5,2,V5,True
+electrodes_problems,V3,1,V3,True
+electrodes_problems,"V5,V6",1,V5 V6,True
+electrodes_problems,Kontaktprobleme aVL ???,1,AVL,False
+electrodes_problems,I???,1,I,False
+electrodes_problems,aVL???,1,AVL,False
+electrodes_problems,v6????,1,V6,False
+electrodes_problems,Elektroden vertauscht???,1,,False
+electrodes_problems,"v4, v5",1,V4 V5,True
+electrodes_problems,"V3,V4-V6",1,V3 V4 V5 V6,True

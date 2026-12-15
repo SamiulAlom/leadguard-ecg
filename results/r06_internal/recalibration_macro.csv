@@ -1,0 +1,193 @@
+cohort,model,adaptation,metric,macro,targets_averaged
+ptb10,attention,Platt scaling and target thresholds,n,2198.0,7
+ptb10,attention,no adaptation,n,2198.0,7
+ptb10,attention,"raw scores adjusted for prevalence, source thresholds",n,2198.0,7
+ptb10,attention,target thresholds only,n,2198.0,7
+ptb10,gate,Platt scaling and target thresholds,n,2198.0,7
+ptb10,gate,no adaptation,n,2198.0,7
+ptb10,gate,"raw scores adjusted for prevalence, source thresholds",n,2198.0,7
+ptb10,gate,target thresholds only,n,2198.0,7
+ptb10,gate_aux,Platt scaling and target thresholds,n,2198.0,7
+ptb10,gate_aux,no adaptation,n,2198.0,7
+ptb10,gate_aux,"raw scores adjusted for prevalence, source thresholds",n,2198.0,7
+ptb10,gate_aux,target thresholds only,n,2198.0,7
+ptb10,residual network,Platt scaling and target thresholds,n,2198.0,7
+ptb10,residual network,no adaptation,n,2198.0,7
+ptb10,residual network,"raw scores adjusted for prevalence, source thresholds",n,2198.0,7
+ptb10,residual network,target thresholds only,n,2198.0,7
+ptb10,attention,Platt scaling and target thresholds,n_pos,75.57142857142857,7
+ptb10,attention,no adaptation,n_pos,75.57142857142857,7
+ptb10,attention,"raw scores adjusted for prevalence, source thresholds",n_pos,75.57142857142857,7
+ptb10,attention,target thresholds only,n_pos,75.57142857142857,7
+ptb10,gate,Platt scaling and target thresholds,n_pos,75.57142857142857,7
+ptb10,gate,no adaptation,n_pos,75.57142857142857,7
+ptb10,gate,"raw scores adjusted for prevalence, source thresholds",n_pos,75.57142857142857,7
+ptb10,gate,target thresholds only,n_pos,75.57142857142857,7
+ptb10,gate_aux,Platt scaling and target thresholds,n_pos,75.57142857142857,7
+ptb10,gate_aux,no adaptation,n_pos,75.57142857142857,7
+ptb10,gate_aux,"raw scores adjusted for prevalence, source thresholds",n_pos,75.57142857142857,7
+ptb10,gate_aux,target thresholds only,n_pos,75.57142857142857,7
+ptb10,residual network,Platt scaling and target thresholds,n_pos,75.57142857142857,7
+ptb10,residual network,no adaptation,n_pos,75.57142857142857,7
+ptb10,residual network,"raw scores adjusted for prevalence, source thresholds",n_pos,75.57142857142857,7
+ptb10,residual network,target thresholds only,n_pos,75.57142857142857,7
+ptb10,attention,Platt scaling and target thresholds,sensitivity,0.3481022746573203,7
+ptb10,attention,no adaptation,sensitivity,0.4748519655654076,7
+ptb10,attention,"raw scores adjusted for prevalence, source thresholds",sensitivity,0.3611719488917312,7
+ptb10,attention,target thresholds only,sensitivity,0.3481022746573203,7
+ptb10,gate,Platt scaling and target thresholds,sensitivity,0.3763438712698556,7
+ptb10,gate,no adaptation,sensitivity,0.5044667828690116,7
+ptb10,gate,"raw scores adjusted for prevalence, source thresholds",sensitivity,0.3931720780144037,7
+ptb10,gate,target thresholds only,sensitivity,0.3763438712698556,7
+ptb10,gate_aux,Platt scaling and target thresholds,sensitivity,0.36046922447735014,7
+ptb10,gate_aux,no adaptation,sensitivity,0.45422487115606336,7
+ptb10,gate_aux,"raw scores adjusted for prevalence, source thresholds",sensitivity,0.35824824195529803,7
+ptb10,gate_aux,target thresholds only,sensitivity,0.36046922447735014,7
+ptb10,residual network,Platt scaling and target thresholds,sensitivity,0.47872643951240945,7
+ptb10,residual network,no adaptation,sensitivity,0.5503260017524186,7
+ptb10,residual network,"raw scores adjusted for prevalence, source thresholds",sensitivity,0.5232261582032162,7
+ptb10,residual network,target thresholds only,sensitivity,0.47872643951240945,7
+ptb10,attention,Platt scaling and target thresholds,specificity,0.9619685746151438,7
+ptb10,attention,no adaptation,specificity,0.9277412156584827,7
+ptb10,attention,"raw scores adjusted for prevalence, source thresholds",specificity,0.9599357598700625,7
+ptb10,attention,target thresholds only,specificity,0.9619685746151438,7
+ptb10,gate,Platt scaling and target thresholds,specificity,0.9546749652477431,7
+ptb10,gate,no adaptation,specificity,0.9163835720787274,7
+ptb10,gate,"raw scores adjusted for prevalence, source thresholds",specificity,0.949734854812684,7
+ptb10,gate,target thresholds only,specificity,0.9546749652477431,7
+ptb10,gate_aux,Platt scaling and target thresholds,specificity,0.9599236147448517,7
+ptb10,gate_aux,no adaptation,specificity,0.9291120682892481,7
+ptb10,gate_aux,"raw scores adjusted for prevalence, source thresholds",specificity,0.9617045785155385,7
+ptb10,gate_aux,target thresholds only,specificity,0.9599236147448517,7
+ptb10,residual network,Platt scaling and target thresholds,specificity,0.9477648420790336,7
+ptb10,residual network,no adaptation,specificity,0.9378560948580132,7
+ptb10,residual network,"raw scores adjusted for prevalence, source thresholds",specificity,0.9444853613004216,7
+ptb10,residual network,target thresholds only,specificity,0.9477648420790336,7
+ptb10,attention,Platt scaling and target thresholds,ppv,0.3184960349343406,7
+ptb10,attention,no adaptation,ppv,0.2271866720190359,7
+ptb10,attention,"raw scores adjusted for prevalence, source thresholds",ppv,0.296583512915309,7
+ptb10,attention,target thresholds only,ppv,0.3184960349343406,7
+ptb10,gate,Platt scaling and target thresholds,ppv,0.33080268013438846,6
+ptb10,gate,no adaptation,ppv,0.22022159294435353,7
+ptb10,gate,"raw scores adjusted for prevalence, source thresholds",ppv,0.2898390250041628,7
+ptb10,gate,target thresholds only,ppv,0.33080268013438846,6
+ptb10,gate_aux,Platt scaling and target thresholds,ppv,0.3092578002776611,7
+ptb10,gate_aux,no adaptation,ppv,0.22490861248413344,7
+ptb10,gate_aux,"raw scores adjusted for prevalence, source thresholds",ppv,0.2935620218434386,7
+ptb10,gate_aux,target thresholds only,ppv,0.3092578002776611,7
+ptb10,residual network,Platt scaling and target thresholds,ppv,0.3334406439258935,7
+ptb10,residual network,no adaptation,ppv,0.29894362502470617,7
+ptb10,residual network,"raw scores adjusted for prevalence, source thresholds",ppv,0.3275058088804835,7
+ptb10,residual network,target thresholds only,ppv,0.3334406439258935,7
+ptb10,attention,Platt scaling and target thresholds,npv,0.9792138426145126,7
+ptb10,attention,no adaptation,npv,0.9830424008625795,7
+ptb10,attention,"raw scores adjusted for prevalence, source thresholds",npv,0.9788041741445684,7
+ptb10,attention,target thresholds only,npv,0.9792138426145126,7
+ptb10,gate,Platt scaling and target thresholds,npv,0.9800569121638111,7
+ptb10,gate,no adaptation,npv,0.9834638323468547,7
+ptb10,gate,"raw scores adjusted for prevalence, source thresholds",npv,0.9793676523285134,7
+ptb10,gate,target thresholds only,npv,0.9800569121638111,7
+ptb10,gate_aux,Platt scaling and target thresholds,npv,0.9796379979253184,7
+ptb10,gate_aux,no adaptation,npv,0.9828108831836865,7
+ptb10,gate_aux,"raw scores adjusted for prevalence, source thresholds",npv,0.9789519450539476,7
+ptb10,gate_aux,target thresholds only,npv,0.9796379979253184,7
+ptb10,residual network,Platt scaling and target thresholds,npv,0.9834196677571373,7
+ptb10,residual network,no adaptation,npv,0.9862840252415576,7
+ptb10,residual network,"raw scores adjusted for prevalence, source thresholds",npv,0.9850244091949294,7
+ptb10,residual network,target thresholds only,npv,0.9834196677571373,7
+ptb10,attention,Platt scaling and target thresholds,f1,0.31164328590540397,7
+ptb10,attention,no adaptation,f1,0.26842020536764105,7
+ptb10,attention,"raw scores adjusted for prevalence, source thresholds",f1,0.3052068342118544,7
+ptb10,attention,target thresholds only,f1,0.31164328590540397,7
+ptb10,gate,Platt scaling and target thresholds,f1,0.31032620429105434,7
+ptb10,gate,no adaptation,f1,0.2697166058253721,7
+ptb10,gate,"raw scores adjusted for prevalence, source thresholds",f1,0.30352971091019854,7
+ptb10,gate,target thresholds only,f1,0.31032620429105434,7
+ptb10,gate_aux,Platt scaling and target thresholds,f1,0.3134783992249958,7
+ptb10,gate_aux,no adaptation,f1,0.25586870526389366,7
+ptb10,gate_aux,"raw scores adjusted for prevalence, source thresholds",f1,0.2950244217688645,7
+ptb10,gate_aux,target thresholds only,f1,0.3134783992249958,7
+ptb10,residual network,Platt scaling and target thresholds,f1,0.36437929418662307,7
+ptb10,residual network,no adaptation,f1,0.3542633052073555,7
+ptb10,residual network,"raw scores adjusted for prevalence, source thresholds",f1,0.3684873933025575,7
+ptb10,residual network,target thresholds only,f1,0.36437929418662307,7
+ptb10,attention,Platt scaling and target thresholds,accuracy,0.9438190562849343,7
+ptb10,attention,no adaptation,accuracy,0.9140582347588717,7
+ptb10,attention,"raw scores adjusted for prevalence, source thresholds",accuracy,0.9412712855842973,7
+ptb10,attention,target thresholds only,accuracy,0.9438190562849343,7
+ptb10,gate,Platt scaling and target thresholds,accuracy,0.9376966073053425,7
+ptb10,gate,no adaptation,accuracy,0.9034901858832705,7
+ptb10,gate,"raw scores adjusted for prevalence, source thresholds",accuracy,0.9320226179643832,7
+ptb10,gate,target thresholds only,accuracy,0.9376966073053425,7
+ptb10,gate_aux,Platt scaling and target thresholds,accuracy,0.942324190822826,7
+ptb10,gate_aux,no adaptation,accuracy,0.9150396464318211,7
+ptb10,gate_aux,"raw scores adjusted for prevalence, source thresholds",accuracy,0.9430326270635643,7
+ptb10,gate_aux,target thresholds only,accuracy,0.942324190822826,7
+ptb10,residual network,Platt scaling and target thresholds,accuracy,0.9342259196672299,7
+ptb10,residual network,no adaptation,accuracy,0.927024567788899,7
+ptb10,residual network,"raw scores adjusted for prevalence, source thresholds",accuracy,0.9322890939815417,7
+ptb10,residual network,target thresholds only,accuracy,0.9342259196672299,7
+ptb10,attention,Platt scaling and target thresholds,brier,0.025022363121637185,7
+ptb10,attention,no adaptation,brier,0.11082557876195227,7
+ptb10,attention,"raw scores adjusted for prevalence, source thresholds",brier,0.07869757436185298,7
+ptb10,attention,target thresholds only,brier,0.11082557876195227,7
+ptb10,gate,Platt scaling and target thresholds,brier,0.02490082300370795,7
+ptb10,gate,no adaptation,brier,0.11971940344997815,7
+ptb10,gate,"raw scores adjusted for prevalence, source thresholds",brier,0.08662748440725218,7
+ptb10,gate,target thresholds only,brier,0.11971940344997815,7
+ptb10,gate_aux,Platt scaling and target thresholds,brier,0.02501580248341031,7
+ptb10,gate_aux,no adaptation,brier,0.11309890220207827,7
+ptb10,gate_aux,"raw scores adjusted for prevalence, source thresholds",brier,0.08126334618352211,7
+ptb10,gate_aux,target thresholds only,brier,0.11309890220207827,7
+ptb10,residual network,Platt scaling and target thresholds,brier,0.02228129210296668,7
+ptb10,residual network,no adaptation,brier,0.0808052070971046,7
+ptb10,residual network,"raw scores adjusted for prevalence, source thresholds",brier,0.07293063052243533,7
+ptb10,residual network,target thresholds only,brier,0.0808052070971046,7
+ptb10,attention,Platt scaling and target thresholds,slope,1.00928242164926,7
+ptb10,attention,no adaptation,slope,0.603458620871338,7
+ptb10,attention,"raw scores adjusted for prevalence, source thresholds",slope,0.603458620871338,7
+ptb10,attention,target thresholds only,slope,0.603458620871338,7
+ptb10,gate,Platt scaling and target thresholds,slope,1.070978511383402,7
+ptb10,gate,no adaptation,slope,0.5951558664812345,7
+ptb10,gate,"raw scores adjusted for prevalence, source thresholds",slope,0.5951558664812344,7
+ptb10,gate,target thresholds only,slope,0.5951558664812345,7
+ptb10,gate_aux,Platt scaling and target thresholds,slope,1.0242532355197222,7
+ptb10,gate_aux,no adaptation,slope,0.5986304290880631,7
+ptb10,gate_aux,"raw scores adjusted for prevalence, source thresholds",slope,0.5986304290880629,7
+ptb10,gate_aux,target thresholds only,slope,0.5986304290880631,7
+ptb10,residual network,Platt scaling and target thresholds,slope,1.1410966827535651,7
+ptb10,residual network,no adaptation,slope,0.35714153205225246,7
+ptb10,residual network,"raw scores adjusted for prevalence, source thresholds",slope,0.3571415320522523,7
+ptb10,residual network,target thresholds only,slope,0.35714153205225246,7
+ptb10,attention,Platt scaling and target thresholds,intercept,0.17582142823847605,7
+ptb10,attention,no adaptation,intercept,-3.166872465480462,7
+ptb10,attention,"raw scores adjusted for prevalence, source thresholds",intercept,-2.513879876716976,7
+ptb10,attention,target thresholds only,intercept,-3.166872465480462,7
+ptb10,gate,Platt scaling and target thresholds,intercept,0.36590007414167486,7
+ptb10,gate,no adaptation,intercept,-3.256553753338337,7
+ptb10,gate,"raw scores adjusted for prevalence, source thresholds",intercept,-2.5694185621262835,7
+ptb10,gate,target thresholds only,intercept,-3.256553753338337,7
+ptb10,gate_aux,Platt scaling and target thresholds,intercept,0.17218492565320798,7
+ptb10,gate_aux,no adaptation,intercept,-3.2196867481642335,7
+ptb10,gate_aux,"raw scores adjusted for prevalence, source thresholds",intercept,-2.5642248878694605,7
+ptb10,gate_aux,target thresholds only,intercept,-3.2196867481642335,7
+ptb10,residual network,Platt scaling and target thresholds,intercept,0.4530202431957942,7
+ptb10,residual network,no adaptation,intercept,-2.899271692004287,7
+ptb10,residual network,"raw scores adjusted for prevalence, source thresholds",intercept,-2.5396626433249607,7
+ptb10,residual network,target thresholds only,intercept,-2.899271692004287,7
+ptb10,attention,Platt scaling and target thresholds,ece,0.004696181191510701,7
+ptb10,attention,no adaptation,ece,0.15834076403547961,7
+ptb10,attention,"raw scores adjusted for prevalence, source thresholds",ece,0.11532549773984976,7
+ptb10,attention,target thresholds only,ece,0.15834076403547961,7
+ptb10,gate,Platt scaling and target thresholds,ece,0.004795472724682741,7
+ptb10,gate,no adaptation,ece,0.1651816731858673,7
+ptb10,gate,"raw scores adjusted for prevalence, source thresholds",ece,0.12243840234423731,7
+ptb10,gate,target thresholds only,ece,0.1651816731858673,7
+ptb10,gate_aux,Platt scaling and target thresholds,ece,0.004393249482726147,7
+ptb10,gate_aux,no adaptation,ece,0.1607651524571696,7
+ptb10,gate_aux,"raw scores adjusted for prevalence, source thresholds",ece,0.11819132065239846,7
+ptb10,gate_aux,target thresholds only,ece,0.1607651524571696,7
+ptb10,residual network,Platt scaling and target thresholds,ece,0.005030291237855501,7
+ptb10,residual network,no adaptation,ece,0.09471189659851383,7
+ptb10,residual network,"raw scores adjusted for prevalence, source thresholds",ece,0.0833503501017404,7
+ptb10,residual network,target thresholds only,ece,0.09471189659851383,7

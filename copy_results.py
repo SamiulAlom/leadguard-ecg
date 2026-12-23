@@ -12,7 +12,7 @@ SRC = Path(sys.argv[1])
 DST = Path(__file__).resolve().parent / "results"
 
 # Tables already released with this repository.
-FOLDERS = ["r01", "r01b", "r03", "r04", "r05_headers", "r06_internal", "r05", "r06"]
+FOLDERS = ["r01", "r01b", "r03", "r04", "r05_headers", "r06_internal", "r05", "r06", "r07"]
 
 for folder in FOLDERS:
     for f in sorted((SRC / folder).glob("*")):

@@ -78,6 +78,7 @@ ran is the hashed source file. Run them in this order:
 | 8 | `05h_georgia_headers_CPU` | Checks the format of the Georgia headers (`results/r05_headers`); see item 21 in section 10 of the plan |
 | 9 | `05_georgia_T4` | One evaluation on Georgia with the frozen models |
 | 10 | `06b_statistics_final_CPU` | Final statistics including Georgia |
+| 11 | `07_editor_summaries_CPU` | Descriptive summaries of existing outputs (no model run): paired-difference classes, seed-matched differences, late rise in validation AP, Chapman-Shaoxing metadata check (`results/r07`); item 22 in section 10 of the plan |
 
 `lglib.py`, `lgeval.py`, `lgstats.py` and `lgtrain.py` are the shared libraries; `build_nb.py` turns a `src_*.py` file
 into a notebook. The numbers `00` to `06` follow the order in which the notebooks were written; use the order in the

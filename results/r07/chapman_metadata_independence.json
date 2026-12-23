@@ -1,0 +1,11 @@
+{
+ "records": 10247,
+ "source_rows": 10646,
+ "duplicate_pairs": 13,
+ "pairs_same_metadata": 13,
+ "pairs_different_export_names": 13,
+ "groups_identical_in_all_15_fields_but_different_waveform": 0,
+ "ages_capped_at_89": 166,
+ "absent_rows": 399,
+ "note": "The source metadata table (Diagnostics.xlsx, 10646 rows) has no patient identifier. For the 10247 matched records its 15 fields (rhythm, beat labels, age, sex and measured intervals, rates, axes and counts) were compared: 13 identical rows belonged to exact waveform pairs, and 0 groups of different waveforms shared all 15 fields. This cannot exclude repeated patients with different recordings."
+}

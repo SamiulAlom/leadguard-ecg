@@ -1,0 +1,40 @@
+cohort,battery,kind,a,b,benefit,equivalent,inconclusive,lower,conditions
+chapman,clean,shared_early,gate,attention,0,0,0,1,1
+chapman,clean,shared_early,gate_aux,attention,0,1,0,0,1
+chapman,clean,shared_early,gate_aux,gate,0,0,1,0,1
+chapman,clean,"shared_early, earlier stopping rule",gate,attention,0,0,1,0,1
+chapman,clean,"shared_early, earlier stopping rule",gate_aux,attention,0,1,0,0,1
+chapman,clean,"shared_early, earlier stopping rule",gate_aux,gate,0,0,1,0,1
+chapman,clean,shared_late,gate,attention,0,1,0,0,1
+chapman,clean,shared_late,gate_aux,attention,0,0,1,0,1
+chapman,clean,shared_late,gate_aux,gate,0,1,0,0,1
+chapman,realistic,shared_early,gate,attention,0,1,12,26,39
+chapman,realistic,shared_early,gate_aux,attention,1,32,3,3,39
+chapman,realistic,shared_early,gate_aux,gate,9,1,27,2,39
+chapman,realistic,shared_late,gate,attention,0,20,18,1,39
+chapman,realistic,shared_late,gate_aux,attention,0,0,37,2,39
+chapman,realistic,shared_late,gate_aux,gate,0,31,7,1,39
+chapman,submitted,shared_early,gate,attention,0,0,0,6,6
+chapman,submitted,shared_early,gate_aux,attention,0,5,1,0,6
+chapman,submitted,shared_early,gate_aux,gate,3,0,3,0,6
+chapman,submitted,shared_late,gate,attention,0,5,1,0,6
+chapman,submitted,shared_late,gate_aux,attention,1,0,5,0,6
+chapman,submitted,shared_late,gate_aux,gate,1,4,1,0,6
+georgia,clean,shared_early,gate,attention,0,0,0,1,1
+georgia,clean,shared_early,gate_aux,attention,0,0,0,1,1
+georgia,clean,shared_early,gate_aux,gate,0,1,0,0,1
+georgia,clean,"shared_early, earlier stopping rule",gate,attention,0,0,1,0,1
+georgia,clean,"shared_early, earlier stopping rule",gate_aux,attention,0,1,0,0,1
+georgia,clean,"shared_early, earlier stopping rule",gate_aux,gate,0,0,1,0,1
+georgia,clean,shared_late,gate,attention,0,1,0,0,1
+georgia,clean,shared_late,gate_aux,attention,0,1,0,0,1
+georgia,clean,shared_late,gate_aux,gate,0,1,0,0,1
+ptb10,clean,shared_early,gate,attention,0,0,1,0,1
+ptb10,clean,shared_early,gate_aux,attention,0,1,0,0,1
+ptb10,clean,shared_early,gate_aux,gate,0,1,0,0,1
+ptb10,clean,"shared_early, earlier stopping rule",gate,attention,0,0,1,0,1
+ptb10,clean,"shared_early, earlier stopping rule",gate_aux,attention,0,1,0,0,1
+ptb10,clean,"shared_early, earlier stopping rule",gate_aux,gate,0,0,1,0,1
+ptb10,clean,shared_late,gate,attention,0,0,1,0,1
+ptb10,clean,shared_late,gate_aux,attention,0,0,1,0,1
+ptb10,clean,shared_late,gate_aux,gate,0,0,1,0,1

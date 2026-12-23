@@ -3,7 +3,8 @@ message: "If you use this code or these results, please cite the paper below."
 title: "LeadGuard: A Controlled Evaluation of Reliability-Aware ECG Lead Aggregation Under Signal Corruption and Dataset Shift"
 type: software
 license: MIT
-version: 1.0.0
+version: 1.0.1
+date-released: "2026-12-23"
 repository-code: "https://github.com/SamiulAlom/leadguard-ecg"
 authors:
   - family-names: "Alom"
